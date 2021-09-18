@@ -1,5 +1,5 @@
 # `config.yml`
-#
+`#
 # PrisonEnchants by Pulsi_
 #
 
@@ -89,4 +89,4 @@ addons:
     # for the Prison plugin
     always-selling: true
     # This option will instantly sell the exploded blocks to Prison
-    sell-exploded-blocks: true
+    sell-exploded-blocks: true`
