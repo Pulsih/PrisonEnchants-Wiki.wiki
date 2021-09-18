@@ -1,9 +1,10 @@
 # `config.yml`
 
-`#`
-`# PrisonEnchants by Pulsi_`
-`#`
-``
+```
+#
+# PrisonEnchants by Pulsi_
+#
+```
 `command-aliases: # Must be lowercase`
   `- "tokens"`
   `- "token"`
