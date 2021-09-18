@@ -92,3 +92,64 @@ addons:
     # This option will instantly sell the exploded blocks to Prison
     sell-exploded-blocks: true
 ```
+
+# `messages.yml`
+```
+#
+# Messages Configuration
+#
+
+plugin:
+  player-balance: "&aYou have &d%balance% Tokens&a!"
+  others-balance: "&a%player% has &d%balance% Tokens&a!"
+  received-message: "&aYou just received &d%amount% Tokens&a!"
+  removed-message: "&c- %amount% Tokens"
+  success-withdraw: "&aYou have withdrew &d%amount% Tokens &a!"
+  set-message: "&aYou have set %player%'s &dTokens &ato &d%amount%&a!"
+  add-message: "&aYou have added &d%amount% Tokens &ato %player%!"
+  remove-message: "&aYou have removed &d%amount% Tokens &afrom %player%!"
+  successfully-enchanted: "&aSuccessfully added &b%level% &alevel of &b%enchant% &afor &d%cost% Tokens&a!"
+  successfully-deenchanted: "&aSuccessfully removed &b%level% &alevel of &b%enchant%!"
+  refund-deenchanted: "&aSuccessfully removed &b%level% &alevel of &b%enchant%&a! &d + %amount% Tokens&a."
+  # In case you don't want a message, you can remove it or add a # to the message, example:
+  #enchant-others: "&aSuccessfully enchanted &b%player% &awith &b%enchant%&a!"
+  #deenchant-others: "&aSuccessfully deenchanted &b%player% &awith &b%enchant%&a!"
+
+  help-message:
+    - ""
+    - "&a&lPrison&9&lEnchants &aHelp page"
+    - ""
+    - "&7Members Commands:"
+    - "&f/token balance|bal [player] &7View the tokens of a player."
+    - "&f/token pay [player] [amount] &7Pay a player with your tokens."
+    - "&f/token withdraw [amount] &7Withdraw an amount of tokens"
+    - "&f/token enchant [enchant] <level> &7Enchant your item with an enchant."
+    - "&f/token deenchant [enchant] <level> &7Remove a level of an enchant."
+    - ""
+
+errors:
+  no-permission: "&cYou don't have the permission!"
+  invalid-enchant: "&cPlease choose a valid enchant!"
+  invalid-number: "&cPlease choose a valid number!"
+  specify-player: "&cPlease specify a player!"
+  specify-number: "&cPlease specify a number!"
+  cannot-deenchant: "&cYou cannot deenchant this item anymore!"
+  nothing-in-hand: "&cYou have nothing in your hand!"
+  insufficient-tokens: "&cYou do not have enough tokens!"
+  non-player: "&cYou are not a player!"
+  no-more-tokens: "&c%player% has no more tokens!"
+  inventory-full: "&cYour inventory is full!"
+  already-maxed: "&cYour &b%enchant% &cEnchant is already maxed!"
+  not-enough-tokens: "&cYou don't have enough tokens!"
+  cannot-enchant-this-item: "&cYou cannot enchant this item!"
+  cannot-find-player: "&cI can't find this player!"
+  cannot-set-negative-number: "&cYou can't set a negative number!"
+
+system:
+  reload-message: "&2Plugin successfully reloaded!"
+  unknown-command: "&cUnknown command!"
+
+usage:
+  enchant-usage: "&cUsage: /token enchant <enchant> [level] [player]"
+  deenchant-usage: "&cUsage: /token deenchant <enchant> [level] [player]"
+```
