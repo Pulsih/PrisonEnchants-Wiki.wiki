@@ -153,3 +153,229 @@ usage:
   enchant-usage: "&cUsage: /token enchant <enchant> [level] [player]"
   deenchant-usage: "&cUsage: /token deenchant <enchant> [level] [player]"
 ```
+
+# `enchants.yml`
+```
+#
+# Enchants File
+#
+
+# You can't change the Enchant / Potion name, only
+# the cost and max level.
+# Do not add more enchantments / potions.
+
+# Negative potions will be applied to the enemy,
+# For example if a sword is enchanted with Poison
+# and you hit your opponent, he will receive Poison.
+
+# You can add a list of allowed-items
+# to manage which item can be enchanted
+# with that specific enchant.
+
+enchants:
+  # From here starts Potions Enchants
+  fireresistance:
+    cost: 10
+    max: 10
+    allowed-items:
+      - "DIAMOND_CHESTPLATE"
+  haste:
+    cost: 10
+    max: 10
+    description: "Allow you to mine every type of blocks faster."
+  healthboost:
+    cost: 10
+    max: 10
+  invisibility:
+    cost: 10
+    max: 10
+  jump:
+    cost: 10
+    max: 10
+    description: "Allow you to jump higher."
+  nightvision:
+    cost: 10
+    max: 10
+    description: "Gives you NightVision."
+  poison:
+    cost: 10
+    max: 10
+  regeneration:
+    cost: 10
+    max: 10
+  slowness:
+    cost: 10
+    max: 10
+  speed:
+    cost: 10
+    max: 10
+    description: "Allow you to run faster."
+  strength:
+    cost: 10
+    max: 10
+    description: "Increase the damage dealt to your opponent."
+  weakness:
+    cost: 10
+    max: 10
+
+  # From here starts the Vanilla Enchants
+  aqua_affinity:
+    cost: 10
+    max: 10
+  bane_af_arthropods:
+    cost: 10
+    max: 10
+  binding:
+    cost: 10
+    max: 10
+  blast_protection:
+    cost: 10
+    max: 10
+  channeling:
+    cost: 10
+    max: 10
+  depth:
+    cost: 10
+    max: 10
+  efficiency:
+    cost: 10
+    max: 10
+    description: "Allow you to mine blocks faster."
+  feather_falling:
+    cost: 10
+    max: 10
+  fire_aspect:
+    cost: 10
+    max: 10
+    description: "Allow you to burn your opponent."
+  fire_protection:
+    cost: 10
+    max: 10
+  flame:
+    cost: 10
+    max: 10
+  fortune:
+    cost: 10
+    max: 10
+    description: "Allow you to find bonus blocks while mining."
+  infinity:
+    cost: 10
+    max: 10
+  impaling:
+    cost: 10
+    max: 10
+  knockback:
+    cost: 10
+    max: 10
+  loyalty:
+    cost: 10
+    max: 10
+  looting:
+    cost: 10
+    max: 10
+  luck_of_the_sea:
+    cost: 10
+    max: 10
+  mending:
+    cost: 10
+    max: 10
+  multishot:
+    cost: 10
+    max: 10
+  piercing:
+    cost: 10
+    max: 10
+  power:
+    cost: 10
+    max: 10
+  projectile_protection:
+    cost: 10
+    max: 10
+  protection:
+    cost: 10
+    max: 10
+  punch:
+    cost: 10
+    max: 10
+  quick_Charge:
+    cost: 10
+    max: 10
+  respiration:
+    cost: 10
+    max: 10
+  riptide:
+    cost: 10
+    max: 10
+  sharpness:
+    cost: 10
+    max: 10
+    description: "Deal more damage to your opponent."
+  silktouch:
+    cost: 10
+    max: 10
+  smite:
+    cost: 10
+    max: 10
+  sweeping:
+    cost: 10
+    max: 10
+  thorns:
+    cost: 10
+    max: 10
+  unbreaking:
+    cost: 10
+    max: 10
+    description: "Increase the durability of your tool."
+  vanishing:
+    cost: 10
+    max: 10
+
+enchants-names:
+  fireresistance: "&7FireResistance"
+  haste: "&7Haste"
+  healthboost: "&7HealthBoost"
+  invisibility: "&7Invisibility"
+  jump: "&7Jump"
+  nightvision: "&7NightVision"
+  poison: "&7Poison"
+  regeneration: "&7Regeneration"
+  slowness: "&7Slowness"
+  speed: "&7Speed"
+  strength: "&7Strength"
+  weakness: "&7Weakness"
+  aqua_affinity: "&7AquaAffinity"
+  bane_of_arthropods: "&7BaneOfArthropods"
+  binding: "&7Binding"
+  blast_protection: "&7BlastProtection"
+  channeling: "&7Channeling"
+  depth: "&7Depth"
+  efficiency: "&7Efficiency"
+  feather_falling: "&7FeatherFalling"
+  fire_aspect: "&7FireAspect"
+  fire_protection: "&7FireProtection"
+  flame: "&7Flame"
+  fortune: "&7Fortune"
+  infinity: "&7Infinity"
+  impaling: "&7Impaling"
+  knockback: "&7Knockback"
+  loyalty: "&7Loyalty"
+  looting: "&7Looting"
+  luck_of_the_sea: "&7LuckOfTheSea"
+  mending: "&7Mending"
+  multishot: "&7Multishot"
+  piercing: "&7Piercing"
+  power: "&7Power"
+  projectile_protection: "&7ProjectileProt"
+  protection: "&7Protection"
+  punch: "&7Punch"
+  quick_charge: "&7QuickCharge"
+  respiration: "&7Respiration"
+  riptide: "&7Riptide"
+  sharpness: "&7Sharpness"
+  silk_touch: "&7SilkTouch"
+  smite: "&7Smite"
+  sweeping: "&7Sweeping"
+  thorns: "&7Thorns"
+  unbreaking: "&7Unbreaking"
+  vanishing: "&7Vanishing"
+```
