@@ -94,7 +94,7 @@ addons:
 ```
 
 # `messages.yml`
-```
+```yaml
 #
 # Messages Configuration
 #
@@ -155,7 +155,7 @@ usage:
 ```
 
 # `enchants.yml`
-```
+```yaml
 #
 # Enchants File
 #
