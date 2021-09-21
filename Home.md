@@ -9,6 +9,8 @@ If you want to add `more enchants` you can join my discord and `suggest` them, t
 
 # Basics
 
+***
+
 ### **How does this plugin works?**
 This is a custom-enchant plugin that allow servers to have exclusive enchants, with custom names, levels, cost, and much more! Every enchant is configuratble via config, messages and mechanics are also configurables!
 
