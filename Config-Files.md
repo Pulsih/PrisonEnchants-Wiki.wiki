@@ -48,8 +48,8 @@ prisonEnchantsExplosionEvent:
     # In ticks, helps to reduce lag to the server
     # You can put to 0 for instantly break blocks
     wait-delay: 1
-    # Every 1000 blocks, it will wait 1 ticks
-    blocks-count: 1000
+    # Every 2500 blocks, it will wait 1 ticks
+    blocks-count: 2500
   # Enabling this option the blocks broken will count
   # the level of fortune in your tool, and they will be
   # multiplied casually based on your fortune level.
