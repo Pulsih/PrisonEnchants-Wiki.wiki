@@ -12,6 +12,8 @@ If you want to add `more enchants` you can join my discord and `suggest` them, t
 ### **How does this plugin works?**
 This is a custom-enchant plugin that allow servers to have exclusive enchants, with custom names, levels, cost, and much more! Every enchant is configuratble via config, messages and mechanics are also configurables!
 
+***
+
 ### **"My enchants are not working, what can i do?"**
 If you have `WorldGuard` installed, firstly check if you have the region claimed with the flag `BLOCK_BREAK` on the value `DENY`.   
 If yes, you need to give him the value `ALLOW`, this prevent the explosions from breaking other blocks out the mine.
