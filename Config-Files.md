@@ -1,6 +1,6 @@
 # `config.yml`
 
-```
+```yaml
 #
 # PrisonEnchants by Pulsi_
 #
