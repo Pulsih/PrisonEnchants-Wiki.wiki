@@ -14,7 +14,8 @@ This is a custom-enchant plugin that allow servers to have exclusive enchants, w
 
 ### **"My enchants are not working, what can i do?"**
 If you have `WorldGuard` installed, firstly check if you have the region claimed with the flag `BLOCK_BREAK` on the value `DENY`.   
-If yes, you need to give him the value `ALLOW`, this prevent the explosions from breaking other blocks out the mine.   
+If yes, you need to give him the value `ALLOW`, this prevent the explosions from breaking other blocks out the mine.
+
 You can disable this `WorldGuard Check` by setting on false the option `addons.worldguard.hook`.   
 You can still make the explosion ignoring some blocks by using the `Block-Blacklist`, situated in the config files of the folder `plugins\PrisonEnchants\CustomEnchants`.   
 
