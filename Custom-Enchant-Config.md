@@ -60,14 +60,21 @@ Identifier | Value
 activaction-sound | String([Sound-Enum-Name](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html)),Integer(Volume),Integer(Pitch),Boolean(Ambient)
 
 ## Enchant activation type *****
-This value is really important, if not specified, the enchant will not be activated.
+This value is **really important**, if not specified, the enchant will not be activated.
 This is used to specify the way the enchant will be activated.
 
 You can choose between `BLOCK-BREAK` and `INTERACT[LEFT/RIGHT/SHIFT_LEFT/SHIFT_RIGHT/UP_LEFT/UP_RIGHT]`
-BLOCK-BREAK means that the enchant will be activated when mining blocks.
-INTERACT means that the enchant will be activated when clicking with the item in the hand (You need to specify the click type inside the square brackets)
+**BLOCK-BREAK **means that the enchant will be activated when mining blocks.
+
+**INTERACT** means that the enchant will be activated when clicking with the item in the hand (You need to specify the click type inside the square brackets)
 - LEFT -> Will activate when left clicking (both shifted and not)
 - RIGHT -> Will activate when right clicking (both shifted and not)
 - SHIFT_LEFT -> Will activate when shift + left clicking (only when shifting)
-- RIGHT_LEFT -> Will activate when shift + right clicking (only when shifting)
-- RIGHT_LEFT -> Will activate when shift + right clicking (only when shifting)
+- RIGHT_RIGHT-> Will activate when shift + right clicking (only when shifting)
+- UP_LEFT -> Will activate when left clicking (only when not shifting)
+- UP_RIGHT -> Will activate when right clicking (only when not shifting)
+(Example: If you want to replicate an enchant such as laser, you will type **activaction-type: "INTERACT[SHIFT_RIGHT]"**)
+
+Identifier | Value
+-----------|------------
+activaction-type | String(Type)
