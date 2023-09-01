@@ -1,4 +1,4 @@
-PrisonEnchants give a massive amount of choices to edit custom enchants, this is the place where everything will be explained!
+PrisonEnchants gives a massive amount of choices to edit custom enchants, this is the place where everything will be explained!
 
 ## Displayname
 The displayname is the name that will be shown in the item lore, you can also use color codes and hex colors, if you choose to add a prefix to the enchants in the config.yml (custom-enchantment-lore.enchantment-prefix), the name of the enchant will be prefix + enchant name for **every** enchant.
