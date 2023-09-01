@@ -74,6 +74,7 @@ You can choose between `BLOCK-BREAK` and `INTERACT[LEFT/RIGHT/SHIFT_LEFT/SHIFT_R
 - RIGHT_RIGHT-> Will activate when shift + right clicking (only when shifting)
 - UP_LEFT -> Will activate when left clicking (only when not shifting)
 - UP_RIGHT -> Will activate when right clicking (only when not shifting)
+
 (Example: If you want to replicate an enchant such as laser, you will type **activaction-type: "INTERACT[SHIFT_RIGHT]"**)
 
 Identifier | Value
