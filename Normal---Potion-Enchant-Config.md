@@ -1,0 +1,1 @@
+## Normal enchant config
