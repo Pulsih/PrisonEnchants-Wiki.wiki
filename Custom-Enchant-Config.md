@@ -59,7 +59,7 @@ Identifier | Value
 -----------|------------
 activaction-sound | String([Sound-Enum-Name](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html)),Integer(Volume),Integer(Pitch),Boolean(Ambient)
 
-## Enchant activation type *****
+## Enchant activation type *
 This value is **really important**, if not specified, the enchant will not be activated.
 This is used to specify the way the enchant will be activated.
 
