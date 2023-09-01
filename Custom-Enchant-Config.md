@@ -64,7 +64,8 @@ This value is **really important**, if not specified, the enchant will not be ac
 This is used to specify the way the enchant will be activated.
 
 You can choose between `BLOCK-BREAK` and `INTERACT[LEFT/RIGHT/SHIFT_LEFT/SHIFT_RIGHT/UP_LEFT/UP_RIGHT]`
-**BLOCK-BREAK **means that the enchant will be activated when mining blocks.
+
+**BLOCK-BREAK** means that the enchant will be activated when mining blocks.
 
 **INTERACT** means that the enchant will be activated when clicking with the item in the hand (You need to specify the click type inside the square brackets)
 - LEFT -> Will activate when left clicking (both shifted and not)
