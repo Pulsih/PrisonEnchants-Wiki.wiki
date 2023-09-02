@@ -2,6 +2,8 @@ PrisonEnchants gives a massive amount of choices to edit custom enchants, this i
 
 The **custom enchant** config implements all the values that a [**normal enchant**](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/Normal-%26-Potion-Enchant-Config) has (not potions!).
 
+**+**
+
 ## Enchant chance
 The enchant chance is how likely is it to activate, this will only affect the enchant if the `activation-type` is on `BLOCK_BREAK`.
 If the path is missing, the enchant will have the chance set to 100% by default.
