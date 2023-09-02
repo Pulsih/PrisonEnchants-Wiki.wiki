@@ -1,21 +1,5 @@
 PrisonEnchants gives a massive amount of choices to edit custom enchants, this is the place where everything will be explained!
-
-## Displayname
-The displayname is the name that will be shown in the item lore, you can also use color codes and hex colors, if you choose to add a prefix to the enchants in the config.yml (custom-enchantment-lore.enchantment-prefix), the name of the enchant will be prefix + enchant name for **every** enchant.
-If the path is missing the enchant will use the default value "&7" + enchant name. 
-
-Identifier | Value
------------|------------
-displayname | String
-
-
-## Max Level
-This section is self-explanatory, the **max level** of the enchant.
-If the path is missing the enchant will use max level = 1 by default.
-
-Identifier | Value
------------|------------
-max-level | Integer
+This is the **custom enchant** config, and it implements all the values that a [**normal enchant**](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/Normal-%26-Potion-Enchant-Config) has (not potions!).
 
 ## Enchant chance
 The enchant chance is how likely is it to activate, this will only affect the enchant if the `activation-type` is on `BLOCK_BREAK`.
