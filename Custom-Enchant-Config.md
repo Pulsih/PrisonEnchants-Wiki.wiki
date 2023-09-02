@@ -59,12 +59,12 @@ Identifier | Value
 -----------|------------
 activaction-sound | String([Sound-Enum-Name](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html)),Integer(Volume),Integer(Pitch),Boolean(Ambient)
 
-## Activation particle
+## Activation effect
 The particle spawned when the enchant is activated, remove the path or put "" to not send anything.
 
 Identifier | Value
 -----------|------------
-activaction-particle | String([Particle-Enum-Name](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html)),Integer(Volume),Integer(Pitch)
+activaction-effect | String([Particle-Enum-Name](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html)
 
 ## Enchant activation type *
 This value is **really important**, if not specified, the enchant will not be activated.
