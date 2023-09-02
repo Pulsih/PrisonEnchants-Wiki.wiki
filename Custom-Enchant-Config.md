@@ -1,4 +1,5 @@
 PrisonEnchants gives a massive amount of choices to edit custom enchants, this is the place where everything will be explained!
+
 This is the **custom enchant** config, and it implements all the values that a [**normal enchant**](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/Normal-%26-Potion-Enchant-Config) has (not potions!).
 
 ## Enchant chance
