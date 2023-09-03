@@ -50,7 +50,7 @@ You can just put the particle name, all the other values are optional.
 
 Identifier | Value
 -----------|------------
-activaction-particle | String([ParticleName])(https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html),Integer(Amount),Integer(OffSetX),Integer(OffSetY),Integer(OffSetZ),Integer(Extra)
+activaction-particle | String([ParticleName](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html)),Integer(Amount),Integer(OffSetX),Integer(OffSetY),Integer(OffSetZ),Integer(Extra)
 
 ## Enchant activation type *
 This value is **really important**, if not specified, the enchant will not be activated.
