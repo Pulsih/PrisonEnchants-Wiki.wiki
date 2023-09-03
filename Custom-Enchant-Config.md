@@ -42,7 +42,7 @@ The last value is optional, if not specified, the enchant will use "false" by de
 
 Identifier | Value
 -----------|------------
-activaction-sound | String([Sound-Enum-Name](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html)),Integer(Volume),Integer(Pitch),Boolean(Ambient)
+activaction-sound | String([SoundName](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html)),Integer(Volume),Integer(Pitch),Boolean(Ambient)
 
 ## Activation particle
 The particle spawned when the enchant is activated, remove the path or put "" to not send anything.
@@ -50,7 +50,7 @@ You can just put the particle name, all the other values are optional.
 
 Identifier | Value
 -----------|------------
-activaction-particle | String([Particle-Enum-Name](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html),Integer(Amount),Integer(OffSetX),Integer(OffSetY),Integer(OffSetZ),Integer(Extra)
+activaction-particle | String([ParticleName](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html),Integer(Amount),Integer(OffSetX),Integer(OffSetY),Integer(OffSetZ),Integer(Extra)
 
 ## Enchant activation type *
 This value is **really important**, if not specified, the enchant will not be activated.
