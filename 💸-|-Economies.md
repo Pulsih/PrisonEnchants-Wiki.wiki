@@ -30,3 +30,75 @@ The **economy commands** will be registered to the server correctly only **after
 # Custom economies
 
 # Adding / removing more economies
+
+When you download the plugin for the first time, your economies section will looks like this:
+```yaml
+economy:
+  plugin-economies:
+    tokens:
+      enabled: true
+      color: "&6"
+      first-join-amount: 100
+    gems:
+      enabled: true
+      color: "&a"
+      first-join-amount: 0
+    shards:
+      enabled: true
+      color: "&5"
+      first-join-amount: 0
+```
+
+If you want to **edit** the plugin economies, follow these steps:
+
+### Adding more economies
+Let's say that you want to **add** another economy called `bricks`, the way to add it is pretty intuitive.
+
+In your config, you want to **add another section**, with the name of our economy ("bricks"), then **fill it** with all the keys inside, our config file will look like this:
+```yaml
+economy:
+  plugin-economies:
+    tokens:
+      enabled: true
+      color: "&6"
+      first-join-amount: 100
+    gems:
+      enabled: true
+      color: "&a"
+      first-join-amount: 0
+    shards:
+      enabled: true
+      color: "&5"
+      first-join-amount: 0
+    bricks:
+      enabled: true
+      color: "&2"
+      first-join-amount: 50
+```
+
+Doing so, your plugin will have now **4** economies, **tokens**, **gems**, **shards** and **bricks**.
+
+The new economy added will have as color `&2` (green) and new players will start with `50` bricks.
+
+### Removing existing economies
+
+Using our previous config as example, we now want to **remove** the economy called `gems`.
+
+To remove the gems economy, you simply have to delete the **gems section** and **all the paths inside**, so now our config will look like this:
+
+```yaml
+economy:
+  plugin-economies:
+    tokens:
+      enabled: true
+      color: "&6"
+      first-join-amount: 100
+    shards:
+      enabled: true
+      color: "&5"
+      first-join-amount: 0
+    bricks:
+      enabled: true
+      color: "&2"
+      first-join-amount: 50
+```
