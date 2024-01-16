@@ -28,3 +28,5 @@ When an economy is **not** enabled, it **won't be registered** to the server.
 The **economy commands** will be registered to the server correctly only **after a restart**.
 
 # Custom economies
+
+# Adding / removing more economies
