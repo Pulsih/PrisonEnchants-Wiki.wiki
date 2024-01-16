@@ -6,3 +6,6 @@ https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/f7014074-8667-4db2
 # Dragon Rush
 https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/c9b1cebb-ebdf-4991-adf0-bf227ae8d566
 
+# Excavator
+https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/ab3d700c-1467-4a34-aa24-26352e2bb0f1
+
