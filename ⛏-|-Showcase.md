@@ -9,3 +9,6 @@ https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/c9b1cebb-ebdf-4991
 # Excavator
 https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/ab3d700c-1467-4a34-aa24-26352e2bb0f1
 
+# Laser
+https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/87918fda-0a97-4e7c-a620-3bcc0f3d8eda
+
