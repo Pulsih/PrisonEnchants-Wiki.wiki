@@ -21,7 +21,7 @@ economy:
   - `color: "&6"` | The color that will replace the placeholder %economy_color% in the messages.
   - `first-join-amount: 100` | The amount of tokens given to the player the first time that he join in the server.
 
-You must specify if the economy is enabled with `enabled: true/false`, the other paths can also not be specified.
+You must at least specify if the economy is enabled with `enabled: true/false`, the other keys can be ignored.
 
 When an economy is **not** enabled, it **won't be registered** to the server.
 
