@@ -29,7 +29,63 @@ When an economy is **not** enabled, it **won't be registered** to the server.
 
 The **economy commands** will be registered to the server correctly only **after a restart**.
 
+
 # Custom economies
+
+The custom economies allows you to pay for enchantments using **other currency plugins** (EssentialsX, CoinsEngine...). This feature **requires [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)** to work!
+
+This part is a bit harder to understand, but in this wiki i'll explain everything.
+
+When you first download the plugin, your config file will look like this:
+
+```yaml
+economy:
+  custom-economies:
+    yourCustomEconomy:
+      enabled: false
+      color: "&2"
+      balance-placeholder: "%yourCustomEconomy_balance%"
+      add-cmd: "yourCustomEconomy add %player% %amount%"
+      remove-cmd: "yourCustomEconomy remove %player% %amount%"
+      set-cmd: "yourCustomEconomy set %player% %amount%"
+```
+
+### Keys
+- `balance-placeholder: "%yourCustomEconomy_balance%"` | The placeholder that will return the player money (MUST BE A RAW NUMBER).
+- `add-cmd: "yourCustomEconomy add %player% %amount%"` | The plugin command to add money to the player.
+- `remove-cmd: "yourCustomEconomy remove %player% %amount%"` | The plugin command to remove money from the player.
+- `set-cmd: "yourCustomEconomy set %player% %amount%"` | The plugin command to set money to the player.
+
+This was an example made by me, to actually use another plugin currency, you'll need to edit these values.
+
+Let's use **[CoinsEngine](https://www.spigotmc.org/resources/coinsengine-economy-and-virtual-currencies.84121/)** for this example:
+
+Firstly, we enable the economy with `enabled: true`, then we **edit the `balance-placeholder`** with the one that CoinsEngine gives to us, that returns a **RAW number**.
+- **balance-placeholder: "%coinsengine_balance_raw_[currency]%"**
+
+Then we **edit the commands** to manage the player balance.
+
+**Do not put the / before the command**, PrisonEnchants will already do it for you.
+
+The placeholders to get the **player name** and the **transaction amount** are `%player%` and `%amount%`. Since the command format of CoinsEngine is **/coins ... <player> <amount>**, we type them like that: _(You can find all these info [here](https://github.com/nulli0n/CoinsEngine-spigot/wiki)_
+- **add-cmd: "coins give %player% %amount%"**
+- **remove-cmd: "coins take %player% %amount%"**
+- **set-cmd: "coins set %player% %amount%"**
+
+That's it, now your config file should looks like this:
+
+```yaml
+economy:
+  custom-economies:
+    yourCustomEconomy:
+      enabled: true
+      color: "&2"
+      balance-placeholder: "%coinsengine_balance_raw_[currency]%"
+      add-cmd: "coins give %player% %amount%"
+      remove-cmd: "coins take %player% %amount%"
+      set-cmd: "coins set %player% %amount%"
+```
+
 
 # Adding / removing more economies
 
