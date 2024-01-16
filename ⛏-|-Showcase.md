@@ -21,3 +21,10 @@ https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/7366ef92-b8cd-4bec
 # Meteor
 https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/e2adc1ac-b0ce-4125-a47a-29c4e3360202
 
+# Moon Power
+https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/0af6c580-c18f-4ef0-8e55-0b10c71ca6f4
+
+# Token Finder
+https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/fed92f8f-a82d-4ebb-8903-2a8679d558ea
+
+**And you can create many more, check out [this](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/Normal-&-Potion-Enchant-Config) page!**
