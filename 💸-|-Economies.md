@@ -6,7 +6,7 @@ In this page you will understand how to `add` / `remove` economies, `editing` th
 By default, PrisonEnchants starts with **3** different economies: **Tokens**, **Gems** and **Shards**.
 An economy can be used to pay for enchantments or to just have more currencies in the server.
 
-The economy section contains **3 paths**, but only one of the is essential: `enabled:`
+The economy section contains **3 keys**, but only one of the is essential: `enabled:`
 ```yaml
 economy:
   plugin-economies:
@@ -16,7 +16,7 @@ economy:
       first-join-amount: 100
 ```
 
-### **Paths**
+### **Keys**
   - `enabled: true` | If not enabled, this economy won't be loaded to the server.
   - `color: "&6"` | The color that will replace the placeholder %economy_color% in the messages, usually used as economy color prefix.
   - `first-join-amount: 100` | The amount of tokens given to the player the first time that he join in the server.
