@@ -16,7 +16,7 @@ economy:
       first-join-amount: 100
 ```
 
-## **Keys**
+### **Keys**
   - `enabled: true` | If not enabled, this economy won't be loaded to the server.
   - `color: "&6"` | The color that will replace the placeholder %economy_color% in the messages.
   - `first-join-amount: 100` | The amount of tokens given to the player the first time that he join in the server.
