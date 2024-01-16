@@ -67,7 +67,7 @@ Then we **edit the commands** to manage the player balance.
 
 **Do not put the / before the command**, PrisonEnchants will already do it for you.
 
-The placeholders to get the **player name** and the **transaction amount** are `%player%` and `%amount%`. Since the command format of CoinsEngine is **/coins ... <player> <amount>**, we type them like that: _(You can find all these info [here](https://github.com/nulli0n/CoinsEngine-spigot/wiki)_
+The placeholders to get the **player name** and the **transaction amount** are `%player%` and `%amount%`. Since the command format of CoinsEngine is **/coins .. <player> <amount>**, we type them like that: _(You can find all these info [here](https://github.com/nulli0n/CoinsEngine-spigot/wiki)_
 - **add-cmd: "coins give %player% %amount%"**
 - **remove-cmd: "coins take %player% %amount%"**
 - **set-cmd: "coins set %player% %amount%"**
