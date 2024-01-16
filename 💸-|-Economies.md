@@ -1,6 +1,6 @@
 In this page you will understand how to `add` / `remove` economies, `editing` the one that already exist and adding `external economies`.
 
-### Plugin economies
+# Plugin economies
 ![image](https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/933c4c2e-1622-4bcb-b4c0-9bb14c4a8b9d)
 
 By default, PrisonEnchants starts with **3** different economies: **Tokens**, **Gems** and **Shards**.
