@@ -5,7 +5,7 @@ In this page you will understand how to `add` / `remove` economies, `editing` th
 ![image](https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/94fc6920-03d6-4a63-bd6f-67222fb5ef46)
 
 
-By default, PrisonEnchants starts with **3** different economies: **Tokens**, **Gems** and **Shards**.
+By default, PrisonEnchants starts with **3** different economies: **tokens**, **gems** and **shards**.
 An economy can be used to pay for enchantments or to just have more currencies in the server.
 
 The economy section contains **3 keys**, but only one of the is essential: `enabled:`
