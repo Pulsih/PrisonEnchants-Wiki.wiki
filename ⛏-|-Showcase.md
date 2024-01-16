@@ -15,3 +15,6 @@ https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/87918fda-0a97-4e7c
 # Layer
 https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/7443ea4e-1f1a-43da-ad14-e2e297678a94
 
+# Lightning
+https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/7366ef92-b8cd-4bec-b9f4-6c3b466a9ee4
+
