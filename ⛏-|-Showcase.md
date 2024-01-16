@@ -18,3 +18,6 @@ https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/7443ea4e-1f1a-43da
 # Lightning
 https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/7366ef92-b8cd-4bec-b9f4-6c3b466a9ee4
 
+# Meteor
+https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/e2adc1ac-b0ce-4125-a47a-29c4e3360202
+
