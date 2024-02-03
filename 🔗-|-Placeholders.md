@@ -5,21 +5,25 @@ You can also see them **in-game** with the command **/pe placeholders**.
 ### **Enchant placeholders:**
 Identifier | Description
 ------------- | -------------
-**%prisonenchants_cost{enchantName}%** | _Get the cost of the selected enchant._
-**%prisonenchants_current_level{enchantName}%** | _Get the current level of the selected enchant in your hand._
-**%prisonenchants_description{enchantName}%** | _Get the description of the selected enchant._
-**%prisonenchants_displayname{enchantName}%** | _Get the displayname of the selected enchant._
-**%prisonenchants_enchant_economy{enchantName}%** | _Get the economy name is use of the selected enchant._
-**%prisonenchants_current_maxlevel{enchantName}%** | _Get the max level of the selected enchant._
+**%prisonenchants_cost{[enchantName]}%** | _Get the cost of the selected enchant._
+**%prisonenchants_current_level{[enchantName]}%** | _Get the current level of the selected enchant in your hand._
+**%prisonenchants_description{[enchantName]}%** | _Get the description of the selected enchant._
+**%prisonenchants_displayname{[enchantName]}%** | _Get the displayname of the selected enchant._
+**%prisonenchants_enchant_economy{[enchantName]}%** | _Get the economy name is use of the selected enchant._
+**%prisonenchants_current_maxlevel{[enchantName]}%** | _Get the max level of the selected enchant._
+
+Where `[enchantName]` is the enchantment name.
 
 ### Economy placeholders:
 Identifier | Description
 ------------- | -------------
-**%prisonenchants{economyName}%** | _Returns how much `{economyName}` the player has (Already formatted with `.`)._
+**%prisonenchants_[economyName]%** | _Returns how much `{economyName}` the player has (Already formatted with `.`)._
 
 You can also format the placeholder adding at the end of it:
 - **_long** | _Return the amount of {economyName} raw._
 - **_formatted** | _Return the amount of {economyName} formatted._
 - **_formatted_long** | _Return the amount of {economyName} formatted without `.`.
+
+Where `[economyName]` is the name of the economy.
 
 Example: `%prisonenchants_tokens_formatted%` -> `4.35k`
