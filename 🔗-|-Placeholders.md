@@ -2,6 +2,7 @@ PrisonEnchants already add the placeholders to your server, you won't have to ty
 
 You can also see them **in-game** with the command **/pe placeholders**.
 
+### **Enchant placeholders:**
 Identifier | Description
 ------------- | -------------
 **%prisonenchants_cost_{enchantName}%** | _Get the cost of the selected enchant._
