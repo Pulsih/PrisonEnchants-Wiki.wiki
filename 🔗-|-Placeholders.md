@@ -2,6 +2,5 @@ PrisonEnchants already add the placeholders to your server, you won't have to ty
 
 Placeholders list:
 `Format: Identifier | Description`
-```
-%prisonenchants_cost_[enchantName]% | Get the cost of the selected enchant.
-```
+
+**%prisonenchants_cost_[enchantName]%** | _Get the cost of the selected enchant._
