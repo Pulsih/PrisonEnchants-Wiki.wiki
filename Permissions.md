@@ -2,9 +2,12 @@ Here you have the complete list of permissions of PrisonEnchants.
 
 Permission | Usage
 ------------- | -------------
-prisonenchants.admin | Access to the `/prisonenchants` command.
-prisonenchants.enchant | Access to the `/prisonenchants enchant` command.
-prisonenchants.enchantlist | Access to the `/prisonenchants enchantList` command.
-prisonenchants.enchantothers | Access to the `/prisonenchants enchantOthers` command. (Usefull for custom guis to force players to enchant the item in the hand)
-prisonenchants.help | Access to the `/prisonenchants help` command. (Display all the info about commands)
-prisonenchants.reload | Access to the `/prisonenchants reload` command.
+**prisonenchants.admin** | _Access to the `/prisonenchants` command._
+**prisonenchants.discord** | _Access to the `/prisonenchants discord` command._
+**prisonenchants.economyList** | _Access to the `/prisonenchants economyList` command._
+**prisonenchants.enchant** | _Access to the `/prisonenchants enchant` command._
+**prisonenchants.enchantList** | _Access to the `/prisonenchants enchantList` command._
+**prisonenchants.forceEnchant** | _Access to the `/prisonenchants forceEnchant` command. (Usefull for custom guis to force players to enchant the item in the hand)_
+**prisonenchants.help** | _Access to the `/prisonenchants help` command. (Display all the info about commands)_
+**prisonenchants.placeholders** | _Access to the `/prisonenchants placeholders` command._
+**prisonenchants.reload** | _Access to the `/prisonenchants reload` command._
