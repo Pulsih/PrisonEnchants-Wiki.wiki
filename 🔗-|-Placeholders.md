@@ -22,4 +22,4 @@ You can also format the placeholder adding at the end of it:
 - **_formatted** | _Return the amount of {economyName} formatted._
 - **_formatted_long** | _Return the amount of {economyName} formatted without `.`.
 
-Example: `%prisonenchants{tokens}_formatted%` -> `4.35k`
+Example: `%prisonenchants_tokens_formatted%` -> `4.35k`
