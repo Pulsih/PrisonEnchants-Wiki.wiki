@@ -21,7 +21,7 @@ Identifier | Description
 
 You can also format the placeholder adding at the end of it:
 - **_long** | _Return the amount of [economyName] raw._
-- **_formatted** | _Return the amount of [economyName} formatted._
+- **_formatted** | _Return the amount of [economyName] formatted._
 - **_formatted_long** | _Return the amount of [economyName] formatted without `.`.
 
 Where `[economyName]` is the name of the economy.
