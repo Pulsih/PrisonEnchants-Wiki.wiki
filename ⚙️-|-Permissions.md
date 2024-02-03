@@ -1,6 +1,8 @@
 Here you have the complete list of permissions of PrisonEnchants.
 
-Permission | Usage
+
+### **Command permissions:**
+Permission | Description
 ------------- | -------------
 **prisonenchants.admin** | _Access to the `/prisonenchants` command._
 **prisonenchants.discord** | _Access to the `/prisonenchants discord` command._
