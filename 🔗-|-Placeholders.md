@@ -1,8 +1,8 @@
 PrisonEnchants already add the placeholders to your server, you won't have to type or download anything.
 
 Placeholders list:
-`Format: Identifier | Description`
 
+`Format: Identifier | Description`
 - **%prisonenchants_cost_[enchantName]%** | _Get the cost of the selected enchant._
 - **%prisonenchants_current_level_[enchantName]%** | _Get the current level of the selected enchant in your hand._
 - **%prisonenchants_description_[enchantName]%** | _Get the description of the selected enchant._
