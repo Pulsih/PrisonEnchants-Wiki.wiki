@@ -17,7 +17,7 @@ Where `[enchantName]` is the enchantment name.
 ### Economy placeholders:
 Identifier | Description
 ------------- | -------------
-**%prisonenchants_[economyName]%** | _Returns how much `{economyName}` the player has (Already formatted with `.`)._
+**%prisonenchants_[economyName]%** | _Returns how much `[economyName]` the player has (Already formatted with `.`)._
 
 You can also format the placeholder adding at the end of it:
 - **_long** | _Return the amount of {economyName} raw._
