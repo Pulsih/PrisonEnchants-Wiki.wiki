@@ -11,3 +11,13 @@ Identifier | Description
 **%prisonenchants_displayname_{enchantName}%** | _Get the displayname of the selected enchant._
 **%prisonenchants_enchant_economy_{enchantName}%** | _Get the economy name is use of the selected enchant._
 **%prisonenchants_current_maxlevel_{enchantName}%** | _Get the max level of the selected enchant._
+
+### Economy placeholders:
+Identifier | Description
+------------- | -------------
+**%prisonenchants_{economyName}%** | _Returns how much `{economyName}` the player has (Already formatted with `.`)._
+
+You can also format the placeholder adding at the end of it:
+- `_long` | _Return the amount of {economyName} raw._
+- `_formatted` | _Return the amount of {economyName} formatted._
+- `_formatted_long` | _Return the amount of {economyName} formatted without `.`.
