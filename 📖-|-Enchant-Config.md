@@ -51,3 +51,8 @@ on-activation: <*>
 This is an example of a custom enchant config, the **apocalypse** enchant, custom enchants are a particular group of enchants that can **execute various tasks** when activating them.
 
 A custom enchant must specify an **activation-type** and at least **1 activating action**.
+
+# Activation type
+You can choose between `2` different activation types:
+- **BLOCK_BREAK** | _Activate the enchant when breaking a block._
+- **INTERACT[...]** | _Activate the enchant when interacting with the item._
