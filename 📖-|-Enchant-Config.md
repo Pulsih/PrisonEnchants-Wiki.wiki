@@ -56,3 +56,15 @@ A custom enchant must specify an **activation-type** and at least **1 activating
 You can choose between `2` different activation types:
 - **BLOCK_BREAK** | _Activate the enchant when breaking a block._
 - **INTERACT[...]** | _Activate the enchant when interacting with the item._
+
+The `INTERACT` activation type need an **additional argument** in order to activate the enchant:
+- **LEFT** | _Activate the enchant when left-clicking._
+- **SHIFT_LEFT **| _Activate the enchant when ONLY shifting + left-clicking._
+- **UP_LEFT** | _Activate the enchant when ONLY not shifting + left-clicking._
+- **RIGHT** | _Activate the enchant when right-clicking._
+- **SHIFT_RIGHT **| _Activate the enchant when ONLY shifting + right-clicking._
+- **UP_RIGHT **| _Activate the enchant when ONLY not shifting + right-clicking._
+
+Examples: 
+![image](https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/20613e2b-1762-4e6c-8e8c-1bb9d62f3763)
+![image](https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/30bee428-68ea-428c-841c-3c98dc982e1c)
