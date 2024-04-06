@@ -1,6 +1,6 @@
 ## Custom enchant config
 ```yaml
-displayname: "&aApocalypse"
+displayname: "&aApocalypse" <*>
 description: "Summon 3 zombies to mine blocks for you."
 max-level: 2
 cost: 10
@@ -10,8 +10,8 @@ chance: 1%
 cooldown: 1200
 conflicts-with:
   - "dragon_rush"
-activation-type: "BLOCK-BREAK"
-on-activation:
+activation-type: "BLOCK-BREAK" <*>
+on-activation: <*>
   send-title:
     action: "SEND_TITLE"
     title: "&4&lApocalypse,&cIncoming!,10,20,40"
@@ -46,3 +46,7 @@ on-activation:
     stay-time: 10
     custom-name: "&a&l%player%'s Zombie"
 ```
+_**<*> means that the config must contains that path.**_
+
+This is an example of a custom enchant config, the **apocalypse** enchant.
+
