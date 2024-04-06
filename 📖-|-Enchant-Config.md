@@ -1,4 +1,7 @@
 ## Custom enchant config
+
+The custom enchant file **implements** part of the paths that were contained in a normal enchant file.
+
 ```yaml
 displayname: "&aApocalypse" <*>
 description: "Summon 3 zombies to mine blocks for you."
