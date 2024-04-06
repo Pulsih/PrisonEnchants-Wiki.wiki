@@ -49,7 +49,6 @@ on-activation: <*>
 **`<*>` _means that the config must contains that path._**
 
 This is an example of a custom enchant config, the **apocalypse** enchant.
-
 Custom enchants are a particular group of enchants that can **execute various tasks** when activating them.
 
 A custom enchant must specify an **activation-type** and at least **1 activating action**.
