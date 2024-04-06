@@ -1,20 +1,48 @@
-Here you have a list of all values that a normal, potion and custom enchant has in common.
-
-The custom enchants has it's own section because it has way more features than normal and potion enchants. [[CustomEnchant]](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/Custom-Enchant-Config)
-
-## Displayname
-The displayname is the name that will be shown in the item lore, you can also use color codes and hex colors, if you choose to add a prefix to the enchants in the config.yml (custom-enchantment-lore.enchantment-prefix), the name of the enchant will be prefix + enchant name for **every** enchant.
-If the path is missing the enchant will use the default value "&7" + enchant name. 
-
-Identifier | Value
------------|------------
-displayname | String
-
-
-## Max Level
-This section is self-explanatory, the **max level** of the enchant.
-If the path is missing the enchant will use max level = 1 by default.
-
-Identifier | Value
------------|------------
-max-level | Integer
+## Custom enchant config
+```yaml
+displayname: "&aApocalypse"
+description: "Summon 3 zombies to mine blocks for you."
+max-level: 2
+cost: 10
+cost-multiplier: "100%"
+enchant-economy: gems
+chance: 1%
+cooldown: 1200
+conflicts-with:
+  - "dragon_rush"
+activation-type: "BLOCK-BREAK"
+on-activation:
+  send-title:
+    action: "SEND_TITLE"
+    title: "&4&lApocalypse,&cIncoming!,10,20,40"
+  play-sound:
+    action: "PLAY_SOUND"
+    sound: "BLOCK_END_PORTAL_SPAWN,5,1,true"
+  spawn-miner1:
+    action: "SPAWN_MINER"
+    location: "RANDOM-5"
+    entity-type: "ZOMBIE"
+    range: "BASED_ON_LEVEL"
+    direction: "DOWN"
+    speed: 5
+    stay-time: 10
+    custom-name: "&a&l%player%'s Zombie"
+  spawn-miner2:
+    action: "SPAWN_MINER"
+    location: "RANDOM-5"
+    entity-type: "ZOMBIE"
+    range: "BASED_ON_LEVEL"
+    direction: "DOWN"
+    speed: 5
+    stay-time: 10
+    custom-name: "&a&l%player%'s Zombie"
+  spawn-miner3:
+    action: "SPAWN_MINER"
+    location: "RANDOM-5"
+    entity-type: "ZOMBIE"
+    range: "BASED_ON_LEVEL"
+    direction: "DOWN"
+    speed: 5
+    stay-time: 10
+    custom-name: "&a&l%player%'s Zombie"
+```
