@@ -5,7 +5,8 @@ You can also see them **in-game** with the command **/pe placeholders**.
 ### **Enchant placeholders:**
 Identifier | Description
 ------------- | -------------
-**%prisonenchants_cost:[enchantName]%** | _Get the cost of the selected enchant._
+**%prisonenchants_base_cost:[enchantName]%** | _Get the base cost of the selected enchant._
+**%prisonenchants_cost:[enchantName]%** / **%prisonenchants_cost:[enchantName]:[number]%** | _Get the actual cost of the selected enchant at the current level (You can also specify how the cost would be with more levels adding another `:` and your number at the end, for example `:3`._
 **%prisonenchants_current_level:[enchantName]%** | _Get the current level of the selected enchant in your hand._
 **%prisonenchants_description:[enchantName]%** | _Get the description of the selected enchant._
 **%prisonenchants_displayname:[enchantName]%** | _Get the displayname of the selected enchant._
