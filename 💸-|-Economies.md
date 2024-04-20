@@ -52,7 +52,6 @@ economy:
       remove-cmd: "yourCustomEconomy remove %player% %amount%"
       set-cmd: "yourCustomEconomy set %player% %amount%"
 ```
-_where <*> is a key that must be specified_
 
 ### Keys
 - `balance-placeholder: "%yourCustomEconomy_balance%"` | The placeholder that will return the player money (MUST BE A RAW NUMBER).
