@@ -1,6 +1,10 @@
-PrisonEnchants already add the placeholders to your server, you won't have to type or download anything.
+> [!IMPORTANT]
+> In order to use these placeholders you MUST download [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/), otherwise they won't be displayed.
 
-You can also see them **in-game** with the command **/pe placeholders**.
+> [!NOTE]
+> PrisonEnchants already register the placeholders to your server, you won't have to type or download anything.
+>
+> You can see the registered placeholders in-game with the command **/pe placeholders**.
 
 ### **Enchant placeholders:**
 Identifier | Description
