@@ -49,7 +49,9 @@ on-activation: <*>
     stay-time: 10
     custom-name: "&a&l%player%'s Zombie"
 ```
-`<*>` _means that the config must contains that path._
+
+> [!NOTE]
+> `<*>` means that the config must contains that path.
 
 This is an example of a custom enchant config, the **apocalypse** enchant, custom enchants are a particular group of enchants that can **execute various tasks** when activating them.
 
