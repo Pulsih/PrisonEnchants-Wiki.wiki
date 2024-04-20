@@ -58,11 +58,11 @@ A custom enchant must specify an **activation-type** and at least **1 activating
 ***
 
 ### Activation type
-You can choose between `2` different activation types:
+You can choose between **2** different activation types:
 - `BLOCK_BREAK` | _Activate the enchant when breaking a block._
 - `INTERACT[...]` | _Activate the enchant when interacting with the item._
 
-The `INTERACT` activation type need an **additional argument** in order to activate the enchant:
+The **INTERACT** activation type need an **additional argument** in order to activate the enchant:
 - `LEFT` | _Activate the enchant when left-clicking._
 - `SHIFT_LEFT` | _Activate the enchant when ONLY shifting + left-clicking._
 - `UP_LEFT` | _Activate the enchant when ONLY not shifting + left-clicking._
