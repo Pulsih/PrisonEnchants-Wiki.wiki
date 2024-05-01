@@ -1,10 +1,9 @@
 Here you have the complete list of permissions of PrisonEnchants.
 
-
 ### Command permissions
 Permission | Description
 ------------- | -------------
-**prisonenchants.admin** | _Access to the `/prisonenchants` command._
+**prisonenchants.admin** | _Access to the `/prisonenchants` command + a lot of functions that only server admin should have (bypass the enchant cost, silent messages etc..)._
 **prisonenchants.discord** | _Access to the `/prisonenchants discord` command._
 **prisonenchants.economyList** | _Access to the `/prisonenchants economyList` command._
 **prisonenchants.enchant** | _Access to the `/prisonenchants enchant` command._
