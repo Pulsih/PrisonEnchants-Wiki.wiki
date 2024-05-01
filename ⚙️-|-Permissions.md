@@ -1,7 +1,7 @@
 Here you have the complete list of permissions of PrisonEnchants.
 
 
-### **Command permissions:**
+### Command permissions
 Permission | Description
 ------------- | -------------
 **prisonenchants.admin** | _Access to the `/prisonenchants` command._
@@ -13,3 +13,12 @@ Permission | Description
 **prisonenchants.help** | _Access to the `/prisonenchants help` command. (Display all the info about commands)_
 **prisonenchants.placeholders** | _Access to the `/prisonenchants placeholders` command._
 **prisonenchants.reload** | _Access to the `/prisonenchants reload` command._
+
+### Economy permissions
+Permission | Description
+------------- | -------------
+**prisonenchants.manage.economyName** | _Access to the `/economyName add/remove/set` commands._
+**prisonenchants.pay.economyName** | _Access to the `/economyName pay` command._
+
+> [!NOTE]
+> "economyName" is the name of the registered economy.
