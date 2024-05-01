@@ -21,4 +21,4 @@ Permission | Description
 **prisonenchants.pay.economyName** | _Access to the `/economyName pay` command._
 
 > [!NOTE]
-> "economyName" is the name of the registered economy.
+> `economyName` is the name of the registered economy.
