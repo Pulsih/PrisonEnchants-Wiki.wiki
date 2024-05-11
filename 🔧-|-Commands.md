@@ -8,7 +8,7 @@ Thanks to the **command modifier arguments** you can determine if the command wi
 
 Adding one of these arguments at the **end** of the command will modify the command behaviour.
 
-[!NOTE]
+> [!NOTE]
 > Not every command is provided with these modifies.
 
 ### Command modifier arguments
