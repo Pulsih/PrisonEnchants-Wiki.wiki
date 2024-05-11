@@ -8,5 +8,8 @@ Thanks to the **command modifier arguments** you can determine if the command wi
 
 Adding one of these arguments at the **end** of the command will modify the command behaviour.
 
+[!NOTE]
+> Not every command is provided with these modifies.
+
 ### Command modifier arguments
 - **silent=true** | _Makes the execute command silent for who sent it. (Usefull when adding tokens through the console without spamming the chat)_
