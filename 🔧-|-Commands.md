@@ -20,18 +20,12 @@ Adding one of these arguments at the **end** of the command will modify the comm
 > [!NOTE]
 > To be allowed to use these commands modifies you need have the permission `prisonenchants.admin`
 
-
-## Examples
-![image](https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/ec1c9168-702f-4814-b8d5-bd7638fbff43)
-_(Add tokens to everyone silently)_
-
-![image](https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/fbf8826b-23fc-45c0-9148-7d057643cd43)
-_(Enchant the item with 1 level of speed without paying)_
-
+> [!NOTE]
+> With the help of the tab completion you can see which modifiers are available for each command.
 
 ## Specific situations
 ### **1# Avoiding TokenFinder from spamming the chat**
 
 ![image](https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/9af6f082-6f1d-414e-8485-d30300e68e7d)
 
-We use `silent_target=true` + the token recap feature to notify the player about the tokens he received **once a while**.
+We use `silent_target=true` + the token recap feature to notify the player about the tokens he received **once in a while**.
