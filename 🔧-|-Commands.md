@@ -12,4 +12,4 @@ Adding one of these arguments at the **end** of the command will modify the comm
 > Not every command is provided with these modifies.
 
 ### Command modifier arguments
-- **silent=true** | _Makes the execute command silent for who sent it. (Usefull when adding tokens through the console without spamming the chat)_
+- `silent=true` | _Makes the execute command **silent** for who sent it. (Usefull when adding tokens through the console without spamming the chat)_
