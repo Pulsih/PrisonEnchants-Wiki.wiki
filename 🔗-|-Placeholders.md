@@ -6,7 +6,7 @@
 >
 > You can see the registered placeholders in-game with the command **/pe placeholders**.
 
-### **Enchant placeholders:**
+# Enchant placeholders
 Identifier | Description
 ------------- | -------------
 **%prisonenchants_base_cost:enchantName%** | _Get the base cost of the selected enchant._
@@ -21,7 +21,7 @@ Identifier | Description
 > `enchantName` is your desired enchant, `number` is your desired number.
 
 
-### Economy placeholders:
+# Economy placeholders
 Identifier | Description
 ------------- | -------------
 **%prisonenchants_economyName%** | _Returns how much `economyName` the player has (Already formatted with `.`)._
