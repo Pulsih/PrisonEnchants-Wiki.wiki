@@ -4,7 +4,7 @@ To see the command permissions click [here](https://github.com/Pulsih/PrisonEnch
 ## Commands mechanism
 PrisonEnchants's commands use an unique way to manage the final result of the execute commands.
 
-Thanks to the **command modifier arguments** you can determine if the command will be **executed silently**, if the possible receiver of the command will **receive the message** or not and many other features.
+Thanks to the `command modifier arguments` you can determine if the command will be **executed silently**, if the possible receiver of the command will **receive the message** or not and many other features.
 
 Adding one of these arguments at the **end** of the command will modify the command behaviour.
 
