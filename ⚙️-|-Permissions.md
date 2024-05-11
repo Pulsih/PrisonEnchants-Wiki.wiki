@@ -1,6 +1,6 @@
 Here you have the complete list of permissions of PrisonEnchants.
 
-### Command permissions
+# Command permissions
 Permission | Description
 ------------- | -------------
 **prisonenchants.admin** | _Access to the `/prisonenchants` command + functions such as cost bypass and silent commands, that only server admin should have._
@@ -13,7 +13,7 @@ Permission | Description
 **prisonenchants.placeholders** | _Access to the `/prisonenchants placeholders` command._
 **prisonenchants.reload** | _Access to the `/prisonenchants reload` command._
 
-### Economy permissions
+# Economy permissions
 Permission | Description
 ------------- | -------------
 **prisonenchants.manage.economyName** | _Access to the `/economyName add/multiplier/remove/set` commands._
