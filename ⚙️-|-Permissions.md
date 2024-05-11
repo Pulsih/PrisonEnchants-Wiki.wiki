@@ -16,7 +16,7 @@ Permission | Description
 ### Economy permissions
 Permission | Description
 ------------- | -------------
-**prisonenchants.manage.economyName** | _Access to the `/economyName add/remove/set` commands._
+**prisonenchants.manage.economyName** | _Access to the `/economyName add/multiplier/remove/set` commands._
 **prisonenchants.multipliers.economyName** | _Access to the `/economyName multipliers` command._
 **prisonenchants.pay.economyName** | _Access to the `/economyName pay` command._
 **prisonenchants.view.economyName** | _Permission to view your and others balance (`/economyName` - `/economyName [playerName]`)._
