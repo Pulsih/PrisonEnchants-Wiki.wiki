@@ -13,3 +13,7 @@ Adding one of these arguments at the **end** of the command will modify the comm
 
 ### Command modifier arguments
 - `silent=true` | _Makes the execute command **silent** for who sent it. (Usefull when adding tokens through the console without spamming the chat)_
+
+
+> [!NOTE]
+> To be allowed to use these commands modifies you need have the permission `prisonenchants.admin`
