@@ -165,3 +165,6 @@ economy:
       color: "&2"
       first-join-amount: 50
 ```
+
+
+# Economy Recap
