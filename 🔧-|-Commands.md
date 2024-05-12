@@ -28,4 +28,4 @@ Adding one of these arguments at the **end** of the command will modify the comm
 
 ![image](https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/9af6f082-6f1d-414e-8485-d30300e68e7d)
 
-We use `silent_target=true` + the token recap feature to notify the player about the tokens he received **once in a while**.
+We use `silent_target=true` + the [economy recap](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%92%B8-%7C-Economies#economy-recap) feature to notify the player about the tokens he received **once in a while**.
