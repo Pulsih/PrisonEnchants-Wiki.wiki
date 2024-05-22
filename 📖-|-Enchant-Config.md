@@ -76,7 +76,7 @@ Examples:
 ![image](https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/30bee428-68ea-428c-841c-3c98dc982e1c)
 
 
-# Activating Action List | 7
+# Activating Action List | Total: 7
 Here you can find a list with detailed explanations of all the available `on-activation` actions.
 
 ## CONSOLE_CMD
@@ -89,4 +89,10 @@ on-activation:
       - "console command 1" # Without /
       - "console command 2" # Without /
 ```
-- Explanation
+
+- Explanation:
+Execute as many commands as you want through console.
+
+You can use cmd placeholders such as %player% and %enchant_level%, PlaceholerAPI placeholders or the random() function built in PrisonEnchants.
+Example:
+![image](https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/4873b397-b708-4cdf-b5ec-abbafa4b2563)
