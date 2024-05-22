@@ -77,3 +77,6 @@ Examples:
 
 
 # Activating Action List
+Here you can find a list with detailed explanations of all the available `on-activation` actions.
+
+## 1# `CONSOLE_CMD`
