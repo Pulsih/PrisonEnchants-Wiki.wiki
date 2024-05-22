@@ -76,7 +76,17 @@ Examples:
 ![image](https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/30bee428-68ea-428c-841c-3c98dc982e1c)
 
 
-# Activating Action List
+# Activating Action List | 7
 Here you can find a list with detailed explanations of all the available `on-activation` actions.
 
-## 1# `CONSOLE_CMD`
+## CONSOLE_CMD
+- Format:
+```yaml
+on-activation:
+  action-name:
+    action: "CONSOLE_CMD"
+    commands:
+      - "console command 1" # Without /
+      - "console command 2" # Without /
+```
+- Explanation
