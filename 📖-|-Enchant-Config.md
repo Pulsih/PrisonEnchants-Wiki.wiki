@@ -89,10 +89,10 @@ on-activation:
       - "console command 1" # Without /
       - "console command 2" # Without /
 ```
-
 - Explanation:
+
 Execute as many commands as you want through console.
 
 You can use cmd placeholders such as %player% and %enchant_level%, PlaceholerAPI placeholders or the random() function built in PrisonEnchants.
-Example:
-![image](https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/4873b397-b708-4cdf-b5ec-abbafa4b2563)
+
+Example: ![image](https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/4873b397-b708-4cdf-b5ec-abbafa4b2563)
