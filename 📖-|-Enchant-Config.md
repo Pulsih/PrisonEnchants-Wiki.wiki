@@ -110,6 +110,15 @@ Here you can find a list with detailed explanations of all the available `on-act
 > [!NOTE]
 > `<*>` means that the action must specify that path.
 
+Summary:
+- [CONSOLE_CMD]()
+- [EXPLOSION]()
+- [PLAY_SOUND]()
+- [SEND_MESSAGE]()
+- [SEND_TITLE]()
+- [SPAWN_ENTITY]()
+- [SPAWN_MINER]()
+
 ## CONSOLE_CMD
 - Format:
 ```yaml
@@ -127,6 +136,21 @@ Execute as many commands as you want through console.
 You can use cmd placeholders such as %player% and %enchant_level%, PlaceholerAPI placeholders or the random() function built in PrisonEnchants.
 
 Example: ![image](https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/4873b397-b708-4cdf-b5ec-abbafa4b2563)
+
+
+## EXPLOSION
+
+
+## PLAY_SOUND
+
+
+## SEND_MESSAGE
+
+
+## SEND_TITLE
+
+
+## SPAWN_ENTITY
 
 
 ## SPAWN_MINER
