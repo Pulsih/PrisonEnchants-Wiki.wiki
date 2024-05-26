@@ -111,13 +111,13 @@ Here you can find a list with detailed explanations of all the available `on-act
 > `<*>` means that the action must specify that path.
 
 Summary:
-- [CONSOLE_CMD]()
-- [EXPLOSION]()
-- [PLAY_SOUND]()
-- [SEND_MESSAGE]()
-- [SEND_TITLE]()
-- [SPAWN_ENTITY]()
-- [SPAWN_MINER]()
+- [CONSOLE_CMD](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config#console_cmd)
+- [EXPLOSION](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config#explosion)
+- [PLAY_SOUND](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config#play_sound)
+- [SEND_MESSAGE](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config#send_message)
+- [SEND_TITLE](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config#send_title)
+- [SPAWN_ENTITY](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config#spawn_entity)
+- [SPAWN_MINER](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config#spawn_miner)
 
 ## CONSOLE_CMD
 - Format:
