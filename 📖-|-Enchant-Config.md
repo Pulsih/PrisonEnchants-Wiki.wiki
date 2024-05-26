@@ -108,7 +108,7 @@ Use the broken block location, this location can be **specified only** when usin
 Here you can find a list with detailed explanations of all the available `on-activation` actions.
 
 > [!NOTE]
-> <*> means that the action must specify that path.
+> `<*>` means that the action must specify that path.
 
 ## CONSOLE_CMD
 - Format:
