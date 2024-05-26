@@ -58,6 +58,9 @@ This is an example of a custom enchant config, the **apocalypse** enchant, custo
 A custom enchant must specify an **activation-type** and at least **1 activating action**.
 
 
+***
+
+
 # Activation type
 You can choose between **2** different activation types:
 - `BLOCK_BREAK` | _Activate the enchant when breaking a block._
@@ -74,6 +77,9 @@ The **INTERACT** activation type need an **additional argument** in order to act
 Examples: 
 ![image](https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/20613e2b-1762-4e6c-8e8c-1bb9d62f3763)
 ![image](https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/30bee428-68ea-428c-841c-3c98dc982e1c)
+
+
+***
 
 
 # Activating Action Location
@@ -94,17 +100,23 @@ on-activation:
 
 Use the broken block location, this location can be **specified only** when using the `activation-type: "BLOCK-BREAK"`
 
+
+***
+
+
 # Activating Action List | Total: 7
 Here you can find a list with detailed explanations of all the available `on-activation` actions.
 
+> [!NOTE]
+> <*> means that the action must specify that path.
 
 ## CONSOLE_CMD
 - Format:
 ```yaml
 on-activation:
   action-name:
-    action: "CONSOLE_CMD"
-    commands:
+    action: "CONSOLE_CMD" <*>
+    commands: <*>
       - "console command 1" # Without /
       - "console command 2" # Without /
 ```
