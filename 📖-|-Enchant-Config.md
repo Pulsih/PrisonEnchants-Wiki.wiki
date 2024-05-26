@@ -79,7 +79,6 @@ Examples:
 # Activating Action Location
 Some activating actions needs to specify a **location** in order to work (ex: `EXPLOSION` or `SPAWN_ENTITY`).
 
-
 PrisonEnchants comes with various ways to specify the action location.
 
 
@@ -93,7 +92,7 @@ on-activation:
 ```
 - Explanation
 
-Use the broken block location, this location can be specified only when using the `activation-type: "BLOCK-BREAK"`
+Use the broken block location, this location can be **specified only** when using the `activation-type: "BLOCK-BREAK"`
 
 # Activating Action List | Total: 7
 Here you can find a list with detailed explanations of all the available `on-activation` actions.
