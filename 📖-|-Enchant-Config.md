@@ -76,8 +76,28 @@ Examples:
 ![image](https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/30bee428-68ea-428c-841c-3c98dc982e1c)
 
 
+# Activating Action Location
+Some activating actions needs to specify a **location** in order to work (ex: `EXPLOSION` or `SPAWN_ENTITY`).
+
+
+PrisonEnchants comes with various ways to specify the action location.
+
+
+## BROKEN_BLOCK
+- Format: 
+```yaml
+on-activation:
+  action-name:
+    action: "YourAction"
+    location: "BROKEN_BLOCK"
+```
+- Explanation
+
+Use the broken block location, this location can be specified only when using the `activation-type: "BLOCK-BREAK"`
+
 # Activating Action List | Total: 7
 Here you can find a list with detailed explanations of all the available `on-activation` actions.
+
 
 ## CONSOLE_CMD
 - Format:
@@ -96,3 +116,18 @@ Execute as many commands as you want through console.
 You can use cmd placeholders such as %player% and %enchant_level%, PlaceholerAPI placeholders or the random() function built in PrisonEnchants.
 
 Example: ![image](https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/4873b397-b708-4cdf-b5ec-abbafa4b2563)
+
+
+## SPAWN_MINER
+```yaml
+on-activation:
+  action-name:
+    action: "SPAWN_MINER"
+    location: ""
+    entity-type: "ZOMBIE"
+    range: "BASED_ON_LEVEL"
+    direction: "DOWN"
+    speed: 5
+    stay-time: 10
+    custom-name: "&a&l%player%'s Zombie"
+```
