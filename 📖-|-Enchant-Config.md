@@ -87,6 +87,12 @@ Some activating actions needs to specify a **location** in order to work (ex: `E
 
 PrisonEnchants comes with various ways to specify the action location.
 
+Summary:
+- [BROKEN_BLOCK](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config/#broken_block)
+- [PLAYER](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config/#player)
+- [RANDOM](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config/#random)
+- [WATCHING_DIRECTION](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config/#watching_direction)
+
 
 ## BROKEN_BLOCK
 - Format: 
@@ -98,7 +104,52 @@ on-activation:
 ```
 - Explanation
 
-Use the broken block location, this location can be **specified only** when using the `activation-type: "BLOCK-BREAK"`
+Use the broken block location, this location can be **specified only** when using the `activation-type: "BLOCK-BREAK"`.
+
+
+## PLAYER
+- Format: 
+```yaml
+on-activation:
+  action-name:
+    action: "YourAction"
+    location: "PLAYER"
+```
+- Explanation
+
+Use the player location.
+
+
+## RANDOM
+- Format: 
+```yaml
+on-activation:
+  action-name:
+    action: "YourAction"
+    location: "RANDOM[distance]"
+```
+- Explanation
+
+Use a random location inside the specified `distance`, if not specified, it will use 0.
+
+The **center** of the random location is the player position.
+
+The distance must be a number **without decimals**.
+
+
+## WATCHING_DIRECTION
+- Format: 
+```yaml
+on-activation:
+  action-name:
+    action: "YourAction"
+    location: "WATCHING_DIRECTION"
+```
+- Explanation
+
+Get the location on the block the player is **looking at**.
+
+The max distance of the player watching direction is specified in the **config.yml** file in the option `enchant-settings.max-watching-direction-distance`
 
 
 ***
