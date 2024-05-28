@@ -2,61 +2,6 @@
 
 The custom enchant file **implements** part of the paths that were contained in a normal enchant file.
 
-```yaml
-displayname: "&aApocalypse" <*>
-description: "Summon 3 zombies to mine blocks for you."
-max-level: 2
-cost: 10
-cost-multiplier: "100%"
-enchant-economy: gems
-chance: 1%
-cooldown: 1200
-conflicts-with:
-  - "dragon_rush"
-activation-type: "BLOCK-BREAK" <*>
-on-activation: <*>
-  send-title:
-    action: "SEND_TITLE"
-    title: "&4&lApocalypse,&cIncoming!,10,20,40"
-  play-sound:
-    action: "PLAY_SOUND"
-    sound: "BLOCK_END_PORTAL_SPAWN,5,1,true"
-  spawn-miner1:
-    action: "SPAWN_MINER"
-    location: "RANDOM-5"
-    entity-type: "ZOMBIE"
-    range: "BASED_ON_LEVEL"
-    direction: "DOWN"
-    speed: 5
-    stay-time: 10
-    custom-name: "&a&l%player%'s Zombie"
-  spawn-miner2:
-    action: "SPAWN_MINER"
-    location: "RANDOM-5"
-    entity-type: "ZOMBIE"
-    range: "BASED_ON_LEVEL"
-    direction: "DOWN"
-    speed: 5
-    stay-time: 10
-    custom-name: "&a&l%player%'s Zombie"
-  spawn-miner3:
-    action: "SPAWN_MINER"
-    location: "RANDOM-5"
-    entity-type: "ZOMBIE"
-    range: "BASED_ON_LEVEL"
-    direction: "DOWN"
-    speed: 5
-    stay-time: 10
-    custom-name: "&a&l%player%'s Zombie"
-```
-
-> [!NOTE]
-> `<*>` means that the config must contains that path.
-
-This is an example of a custom enchant config, the **apocalypse** enchant, custom enchants are a particular group of enchants that can **execute various tasks** when activating them.
-
-A custom enchant must specify an **activation-type** and at least **1 activating action**.
-
 
 ***
 
