@@ -47,8 +47,8 @@ Some activating actions needs to specify a **location** in order to work (ex: `E
 ```yaml
 on-activation:
   action-name:
-    action: "YourAction"
-    location: "BROKEN_BLOCK" <--
+    action: "yourAction"
+    location: "yourLocation" <--
 ```
 
 Summary:
