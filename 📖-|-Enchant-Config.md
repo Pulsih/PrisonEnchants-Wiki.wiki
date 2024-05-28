@@ -30,7 +30,12 @@ Examples:
 # Enchant Action Location
 Some activating actions needs to specify a **location** in order to work (ex: `EXPLOSION` or `SPAWN_ENTITY`).
 
-PrisonEnchants comes with various ways to specify the action location.
+```yaml
+on-activation:
+  action-name:
+    action: "YourAction"
+    location: "BROKEN_BLOCK" <--
+```
 
 Summary:
 - [BROKEN_BLOCK](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config/#broken_block)
@@ -40,40 +45,25 @@ Summary:
 
 
 ## BROKEN_BLOCK
-- Format: 
 ```yaml
-on-activation:
-  action-name:
-    action: "YourAction"
-    location: "BROKEN_BLOCK"
+location: "BROKEN_BLOCK"
 ```
-- Explanation
 
-Use the broken block location, this location can be **specified only** when using the `activation-type: "BLOCK-BREAK"`.
+Use the broken block location, this location can be specified **only** when using the `activation-type: "BLOCK-BREAK"`.
 
 
 ## PLAYER
-- Format: 
 ```yaml
-on-activation:
-  action-name:
-    action: "YourAction"
-    location: "PLAYER"
+location: "PLAYER"
 ```
-- Explanation
 
 Use the player location.
 
 
 ## RANDOM
-- Format: 
 ```yaml
-on-activation:
-  action-name:
-    action: "YourAction"
-    location: "RANDOM[distance]"
+location: "RANDOM[distance]"
 ```
-- Explanation
 
 Use a random location inside the specified `distance`, if not specified, it will use 0.
 
@@ -83,20 +73,26 @@ The distance must be a number **without decimals**.
 
 
 ## WATCHING_DIRECTION
-- Format: 
 ```yaml
-on-activation:
-  action-name:
-    action: "YourAction"
-    location: "WATCHING_DIRECTION"
+location: "WATCHING_DIRECTION"
 ```
-- Explanation
 
 Get the location on the block the player is **looking at**.
 
-The max distance of the player watching direction is specified in the **config.yml** file in the option `enchant-settings.max-watching-direction-distance`
+The max distance of the player watching direction is specified in the `config.yml` file in the option `enchant-settings.max-watching-direction-distance`
 
 
+## Modifying Result Location
+You can modify the location choose using the key-character `+`, the `amount` and the `axis`.
+
+You also add more than **1** axis per time.
+
+Example:
+```yaml
+location: "PLAYER+2x+2z"
+location: "RANDOM[10]+-2y"
+location: "BLOCK_BREAK+5y"
+```
 ***
 
 
