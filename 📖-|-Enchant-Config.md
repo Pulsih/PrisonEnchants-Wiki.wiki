@@ -8,6 +8,10 @@ cost-multiplier: "50%" # The cost increasing %
 enchant-economy: "availableEconomy" # The registered economy that will be used for the cost.
 conflicts-with: # Enchant names that will conflict with this one (you won't be able to enchant if you have already one of these enchants in the item)
   - "enchantName"
+item-blacklist: # List of items where you won't be able to add this enchant.
+  - "DIAMOND_SWORD"
+  - "GOLD_SWORD"
+item-blacklist-is-whitelist: false # Turns the item blacklist in a whitelist.
 ```
 These are the properties that every single enchant will have.
 
