@@ -7,7 +7,7 @@ cost: 10 # The base cost the enchant.
 cost-multiplier: "50%" # The cost increasing %
 enchant-economy: "availableEconomy" # The registered economy that will be used for the cost.
 conflicts-with: # Enchant names that will conflict with this one (you won't be able to enchant if you have already one of these enchants in the item)
-  - "dragon_rush"
+  - "enchantName"
 ```
 These are the properties that every single enchant will have.
 
@@ -19,8 +19,13 @@ The **displayname** is the only propriety that an enchant config needs to specif
 
 # Custom Enchant Properties
 ```yaml
-
+chance: "50%" # The chance to activate the enchant.
+cooldown: 20 # The enchant cooldown in ticks.
 ```
+The custom enchant implements all of the [normal enchant properties](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config/#normal-enchant-properties) + `chance` and `cooldown`.
+
+
+***
 
 
 # Activation type
