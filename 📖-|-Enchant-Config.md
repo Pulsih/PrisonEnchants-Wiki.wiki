@@ -138,8 +138,8 @@ location: "BLOCK_BREAK+5y"
 # Available Enchant Action
 ```yaml
 on-activation:
-  action-name: <--
-    action: "yourAction"
+  action-name:
+    action: "yourAction" <--
     actionArguments...
 ```
 
