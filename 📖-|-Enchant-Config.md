@@ -24,6 +24,8 @@ cooldown: 20 # The enchant cooldown in ticks.
 ```
 The custom enchant implements all of the [normal enchant properties](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config/#normal-enchant-properties) + `chance` and `cooldown`.
 
+All the other features are **only** available for the **custom enchants**.
+
 
 ***
 
