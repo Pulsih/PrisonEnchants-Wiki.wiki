@@ -205,15 +205,23 @@ Example: ![image](https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/
 
 
 ## SPAWN_MINER
+- Format
 ```yaml
 on-activation:
   action-name:
-    action: "SPAWN_MINER"
-    location: ""
-    entity-type: "ZOMBIE"
-    range: "BASED_ON_LEVEL"
-    direction: "DOWN"
-    speed: 5
-    stay-time: 10
-    custom-name: "&a&l%player%'s Zombie"
+    action: "SPAWN_MINER" <*>
+    location: "yourLocation" <*>
+    entity-type: "yourEntity" <*>
+    custom-name: "&a%player%'s entity" # The entity custom name.
+    range: "yourRange" <*>
+    max-range: "yourMaxRange"
+    direction: "yourDirection" # The direction where the entity will go.
+    speed: 4 # The movement speed.
+    mine-speed: 10 # Delay between explosions, in ticks.
+    stay-time: 4 # Delay before removing the entity, in seconds.
 ```
+- Explanation
+
+Summon the selected entity and make it mine for you.
+
+The entity will mine a cuboid, based on your range, on your fortune and your selected speed (`mine-speed`).
