@@ -21,10 +21,13 @@ The **displayname** is the only propriety that an enchant config needs to specif
 ```yaml
 chance: "50%" # The chance to activate the enchant.
 cooldown: 20 # The enchant cooldown in ticks.
-```
-The custom enchant implements all of the [normal enchant properties](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config/#normal-enchant-properties) + `chance` and `cooldown`.
 
-All the other features are **only** available for the **custom enchants**.
+activation-type: "yourActivationType"
+on-activation:
+  action-name:
+  ...
+```
+The custom enchant implements all of the [normal enchant properties](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config/#normal-enchant-properties) + `chance`, `cooldown`, `activation-type` and `on-activation` section.
 
 
 ***
