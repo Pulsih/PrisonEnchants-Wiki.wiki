@@ -7,17 +7,31 @@ The custom enchant file **implements** part of the paths that were contained in 
 
 
 # Activation type
-You can choose between **2** different activation types:
-- `BLOCK_BREAK` | _Activate the enchant when breaking a block._
-- `INTERACT[...]` | _Activate the enchant when interacting with the item._
+The activation type allows you to choose the way the enchant will be activated.
 
-The **INTERACT** activation type need an **additional argument** in order to activate the enchant:
-- `LEFT` | _Activate the enchant when left-clicking._
-- `SHIFT_LEFT` | _Activate the enchant when ONLY shifting + left-clicking._
-- `UP_LEFT` | _Activate the enchant when ONLY not shifting + left-clicking._
-- `RIGHT` | _Activate the enchant when right-clicking._
-- `SHIFT_RIGHT` | _Activate the enchant when ONLY shifting + right-clicking._
-- `UP_RIGHT` | _Activate the enchant when ONLY not shifting + right-clicking._
+Summary:
+- [BLOCK-BREAK](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config/#block-break)
+- [INTERACT](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config/#interact)
+
+
+## BLOCK-BREAK
+```yaml
+activation-type: "BLOCK-BREAK"
+```
+Activate the enchant when **breaking** a block, this will also unlock the [enchant action location](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config/_edit#enchant-action-location) `BROKEN_BLOCK`.
+
+
+## INTERACT
+```yaml
+activation-type: "INTERACT[...]"
+```
+Activate the enchant when **interacting** the the item in the hand, this type of activation needs to specify an **additional argument**.
+- **LEFT** | _Activate the enchant when left-clicking._
+- **SHIFT_LEFT** | _Activate the enchant when ONLY shifting + left-clicking._
+- **UP_LEFT** | _Activate the enchant when ONLY not shifting + left-clicking._
+- **RIGHT** | _Activate the enchant when right-clicking._
+- **SHIFT_RIGHT** | _Activate the enchant when ONLY shifting + right-clicking._
+- **UP_RIGHT** | _Activate the enchant when ONLY not shifting + right-clicking._
 
 Examples: 
 ![image](https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/20613e2b-1762-4e6c-8e8c-1bb9d62f3763)
@@ -48,7 +62,6 @@ Summary:
 ```yaml
 location: "BROKEN_BLOCK"
 ```
-
 Use the broken block location, this location can be specified **only** when using the `activation-type: "BLOCK-BREAK"`.
 
 
@@ -56,7 +69,6 @@ Use the broken block location, this location can be specified **only** when usin
 ```yaml
 location: "PLAYER"
 ```
-
 Use the player location.
 
 
@@ -64,7 +76,6 @@ Use the player location.
 ```yaml
 location: "RANDOM[distance]"
 ```
-
 Use a random location inside the specified `distance`, if not specified, it will use 0.
 
 The **center** of the random location is the player position.
@@ -76,7 +87,6 @@ The distance must be a number **without decimals**.
 ```yaml
 location: "WATCHING_DIRECTION"
 ```
-
 Get the location on the block the player is **looking at**.
 
 The max distance of the player watching direction is specified in the `config.yml` file in the option `enchant-settings.max-watching-direction-distance`
