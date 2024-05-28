@@ -103,10 +103,18 @@ location: "PLAYER+2x+2z"
 location: "RANDOM[10]+-2y"
 location: "BLOCK_BREAK+5y"
 ```
+
+
 ***
 
 
-# Available Enchant Action List
+# Available Enchant Action
+```yaml
+on-activation:
+  action-name: <--
+    action: "yourAction"
+    actionArguments...
+```
 
 > [!NOTE]
 > `<*>` means that the action must specify that path.
@@ -121,17 +129,12 @@ Summary:
 - [SPAWN_MINER](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config#spawn_miner)
 
 ## CONSOLE_CMD
-- Format:
 ```yaml
-on-activation:
-  action-name:
-    action: "CONSOLE_CMD" <*>
-    commands: <*>
-      - "console command 1" # Without /
-      - "console command 2" # Without /
+action: "CONSOLE_CMD" <*>
+commands: <*>
+  - "console command 1" # Without /
+  - "console command 2" # Without /
 ```
-- Explanation:
-
 Execute as many commands as you want through console.
 
 You can use cmd placeholders such as %player% and %enchant_level%, PlaceholerAPI placeholders or the random() function built in PrisonEnchants.
