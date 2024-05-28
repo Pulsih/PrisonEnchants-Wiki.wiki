@@ -1,6 +1,15 @@
-# Custom enchant config
+# Normal Enchant Properties
+```yaml
+displayname: "&aEnchantName" <*> # The name visualized in the item lore.
+description: "Enchant Description." # The description shown in the description placeholder.
+max-level: 2 # The max level of the enchant.
+cost: 10 # The base cost the enchant.
+cost-multiplier: "50%" # The cost increasing %
+enchant-economy: "availableEconomy" # The registered economy that will be used for the cost.
+```
+These are the properties that every single enchant will have.
 
-The custom enchant file **implements** part of the paths that were contained in a normal enchant file.
+The **displayname** is the only propriety that an enchant config needs to specify.
 
 
 ***
