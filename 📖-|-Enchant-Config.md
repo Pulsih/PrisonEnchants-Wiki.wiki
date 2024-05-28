@@ -6,6 +6,8 @@ max-level: 2 # The max level of the enchant.
 cost: 10 # The base cost the enchant.
 cost-multiplier: "50%" # The cost increasing %
 enchant-economy: "availableEconomy" # The registered economy that will be used for the cost.
+conflicts-with: # Enchant names that will conflict with this one (you won't be able to enchant if you have already one of these enchants in the item)
+  - "dragon_rush"
 ```
 These are the properties that every single enchant will have.
 
@@ -13,6 +15,12 @@ The **displayname** is the only propriety that an enchant config needs to specif
 
 
 ***
+
+
+# Custom Enchant Properties
+```yaml
+
+```
 
 
 # Activation type
