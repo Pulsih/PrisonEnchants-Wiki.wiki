@@ -188,12 +188,9 @@ You can use cmd placeholders such as %player% and %enchant_level%, PlaceholerAPI
 
 Example: ![image](https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/4873b397-b708-4cdf-b5ec-abbafa4b2563)
 
-## <details>
-  <summary>EXPLOSION</summary>
 
 ## EXPLOSION
 
-</details>
 
 ## PLAY_SOUND
 
