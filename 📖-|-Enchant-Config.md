@@ -209,3 +209,29 @@ on-activation:
 Summon the selected entity and make it mine for you.
 
 The entity will mine a cuboid, based on your range, on your fortune and your selected speed (`mine-speed`).
+
+
+## SPAWM_PARTICLE
+- Format
+```yaml
+on-activation:
+  action-name:
+    action: "SPAWN_PARTICLE" <*>
+    location: "yourLocation" <*>
+    particle: "yourParticle" <*>
+```
+- Explanation
+
+Spawn the selected particle at the given location.
+
+The `particle` path has a sintax to follow:
+
+```yaml
+particle: "PARTICLE_ENUM_NAME<*>,count,offSetX,offSetY,offSetZ,extra"
+```
+The particle will work if you at least specify the PARTICLE_ENUM_NAME that you can find typing on google "particle enum list spigot <yourServerVersion>"
+- `count` -> How many particles will be spawned.
+- `offSetX` -> Random range on the x axis where the particle can spawn.
+- `offSetY` -> Random range on the y axis where the particle can spawn.
+- `offSetZ` -> Random range on the z axis where the particle can spawn.
+- `extra` -> Extra value that modify the particles (usually the speed).
