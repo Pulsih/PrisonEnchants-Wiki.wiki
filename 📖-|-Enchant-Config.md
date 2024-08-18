@@ -45,14 +45,14 @@ Summary:
 - [INTERACT](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config/#interact)
 
 
-## BLOCK-BREAK
+### BLOCK-BREAK
 ```yaml
 activation-type: "BLOCK-BREAK"
 ```
 Activate the enchant when **breaking** a block, this will also unlock the [enchant action location](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config/#enchant-action-location) `BROKEN_BLOCK`.
 
 
-## INTERACT
+### INTERACT
 ```yaml
 activation-type: "INTERACT[...]"
 ```
