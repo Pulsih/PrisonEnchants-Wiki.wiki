@@ -40,34 +40,25 @@ The custom enchant implements all of the [normal enchant properties](https://git
 # Activation type
 The activation type allows you to choose the way the enchant will be activated.
 
-Summary:
-- [BLOCK-BREAK](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config/#block-break)
-- [INTERACT](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config/#interact)
+Available activation types: `BLOCK-BREAK`, `RAYCAST`
 
-
-### BLOCK-BREAK
 ```yaml
 activation-type: "BLOCK-BREAK"
 ```
-Activate the enchant when **breaking** a block, this will also unlock the [enchant action location](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config/#enchant-action-location) `BROKEN_BLOCK`.
+Activate the enchant when **breaking** a block..
 
-
-### INTERACT
 ```yaml
-activation-type: "INTERACT[...]"
+activation-type: "RAYCAST[...]"
 ```
-Activate the enchant when **interacting** the the item in the hand, this type of activation needs to specify an **additional argument**.
-- **LEFT** | _Activate the enchant when left-clicking._
-- **SHIFT_LEFT** | _Activate the enchant when ONLY shifting + left-clicking._
-- **UP_LEFT** | _Activate the enchant when ONLY not shifting + left-clicking._
-- **RIGHT** | _Activate the enchant when right-clicking._
-- **SHIFT_RIGHT** | _Activate the enchant when ONLY shifting + right-clicking._
-- **UP_RIGHT** | _Activate the enchant when ONLY not shifting + right-clicking._
+Activate the enchant when **interacting** with the item in the hand, this type of activation needs to specify an **additional argument**.
 
-Examples: 
-![image](https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/20613e2b-1762-4e6c-8e8c-1bb9d62f3763)
-![image](https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/30bee428-68ea-428c-841c-3c98dc982e1c)
-
+Using this activation type, will use as activating location the **block the player is looking at**, with a range defined in the `config.yml`.
+- **RAYCAST[LEFT]** | _Activate the enchant when left-clicking._
+- **RAYCAST[SHIFT_LEFT]** | _Activate the enchant when ONLY shifting + left-clicking._
+- **RAYCAST[UP_LEFT]** | _Activate the enchant when ONLY not shifting + left-clicking._
+- **RAYCAST[RIGHT]** | _Activate the enchant when right-clicking._
+- **RAYCAST[SHIFT_RIGHT]** | _Activate the enchant when ONLY shifting + right-clicking._
+- **RAYCAST[UP_RIGHT]** | _Activate the enchant when ONLY not shifting + right-clicking._
 
 ***
 
