@@ -17,7 +17,7 @@ These are the properties that every single enchant will have.
 
 The **displayname** is the only propriety that an enchant config needs to specify.
 
-**
+
 
 # Custom Enchant Properties
 ```yaml
