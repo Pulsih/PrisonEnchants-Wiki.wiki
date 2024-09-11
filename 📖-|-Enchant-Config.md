@@ -18,8 +18,6 @@ These are the properties that every single enchant will have.
 The **displayname** is the only propriety that an enchant config needs to specify.
 
 
-***
-
 
 # Custom Enchant Properties
 ```yaml
@@ -33,8 +31,6 @@ on-activation:
 ```
 The custom enchant implements all of the [normal enchant properties](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config/#normal-enchant-properties) + `chance`, `cooldown`, `activation-type` and `on-activation` section.
 
-
-***
 
 
 # Activation type
@@ -52,15 +48,13 @@ activation-type: "RAYCAST[...]"
 ```
 Activate the enchant when **interacting** with the item in the hand, the activating location will be the **block the player is looking at**, with a range defined in the `config.yml`. This type of activation needs to specify an **additional argument**.
 
-Using this activation type, will use as activating location the **block the player is looking at**, with a range defined in the `config.yml`.
 - `RAYCAST[LEFT]` -> Activate the enchant when left-clicking.
-- RAYCAST[SHIFT_LEFT] | _Activate the enchant when ONLY shifting + left-clicking._
-- RAYCAST[UP_LEFT] | _Activate the enchant when ONLY not shifting + left-clicking._
-- RAYCAST[RIGHT] | _Activate the enchant when right-clicking._
-- RAYCAST[SHIFT_RIGHT] | _Activate the enchant when ONLY shifting + right-clicking._
-- RAYCAST[UP_RIGHT] | _Activate the enchant when ONLY not shifting + right-clicking._
+- `RAYCAST[SHIFT_LEFT]` -> Activate the enchant when ONLY shifting + left-clicking.
+- `RAYCAST[UP_LEFT]` -> Activate the enchant when ONLY not shifting + left-clicking.
+- `RAYCAST[RIGHT]` -> Activate the enchant when right-clicking.
+- `RAYCAST[SHIFT_RIGHT]` -> Activate the enchant when ONLY shifting + right-clicking.
+- `RAYCAST[UP_RIGHT]` -> Activate the enchant when ONLY not shifting + right-clicking.
 
-***
 
 
 # Available Action Locations
