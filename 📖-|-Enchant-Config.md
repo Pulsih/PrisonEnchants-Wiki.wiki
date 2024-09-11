@@ -50,15 +50,15 @@ Activate the enchant when **breaking** a block..
 ```yaml
 activation-type: "RAYCAST[...]"
 ```
-Activate the enchant when **interacting** with the item in the hand, this type of activation needs to specify an **additional argument**.
+Activate the enchant when **interacting** with the item in the hand, the activating location will be the **block the player is looking at**, with a range defined in the `config.yml`. This type of activation needs to specify an **additional argument**.
 
 Using this activation type, will use as activating location the **block the player is looking at**, with a range defined in the `config.yml`.
-- **RAYCAST[LEFT]** | _Activate the enchant when left-clicking._
-- **RAYCAST[SHIFT_LEFT]** | _Activate the enchant when ONLY shifting + left-clicking._
-- **RAYCAST[UP_LEFT]** | _Activate the enchant when ONLY not shifting + left-clicking._
-- **RAYCAST[RIGHT]** | _Activate the enchant when right-clicking._
-- **RAYCAST[SHIFT_RIGHT]** | _Activate the enchant when ONLY shifting + right-clicking._
-- **RAYCAST[UP_RIGHT]** | _Activate the enchant when ONLY not shifting + right-clicking._
+- `RAYCAST[LEFT]` -> Activate the enchant when left-clicking.
+- RAYCAST[SHIFT_LEFT] | _Activate the enchant when ONLY shifting + left-clicking._
+- RAYCAST[UP_LEFT] | _Activate the enchant when ONLY not shifting + left-clicking._
+- RAYCAST[RIGHT] | _Activate the enchant when right-clicking._
+- RAYCAST[SHIFT_RIGHT] | _Activate the enchant when ONLY shifting + right-clicking._
+- RAYCAST[UP_RIGHT] | _Activate the enchant when ONLY not shifting + right-clicking._
 
 ***
 
