@@ -17,7 +17,7 @@ These are the properties that every single enchant will have.
 
 The **displayname** is the only propriety that an enchant config needs to specify.
 
-
+***
 
 # Custom Enchant Properties
 ```yaml
@@ -31,7 +31,7 @@ on-activation:
 ```
 The custom enchant implements all of the [normal enchant properties](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config/#normal-enchant-properties) + `chance`, `cooldown`, `activation-type` and `on-activation` section.
 
-
+***
 
 # Activation type
 The activation type allows you to choose the way the enchant will be activated.
@@ -82,7 +82,7 @@ Example:
 ```yaml
 location: "PLAYER+2x+2z"
 location: "RANDOM[10]+-2y"
-location: "BLOCK_BREAK+5y"
+location: "ACTIVATING_LOCATION+5y"
 ```
 
 
@@ -90,24 +90,15 @@ location: "BLOCK_BREAK+5y"
 
 
 # Available Enchant Action
+The enchant actions are tasks executed once the custom enchant has been **activated**.
 ```yaml
 on-activation:
   action-name:
     action: "yourAction" <--
-    actionArguments...
+    ...
 ```
 
-> [!NOTE]
-> `<*>` means that the action must specify that path.
-
-Summary:
-- [CONSOLE_CMD](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config#console_cmd)
-- [EXPLOSION](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config#explosion)
-- [PLAY_SOUND](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config#play_sound)
-- [SEND_MESSAGE](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config#send_message)
-- [SEND_TITLE](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config#send_title)
-- [SPAWN_ENTITY](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config#spawn_entity)
-- [SPAWN_MINER](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config#spawn_miner)
+Available enchant actions: `CONSOLE_CMD`, `EXPLOSION`, `PLAY_SOUND`, `SEND_MESSAGE`, `SEND_TITLE`, `SPAWN_ENTITY`, `SPAWN_MINER`.
 
 ## CONSOLE_CMD
 ```yaml
@@ -125,6 +116,7 @@ Example: ![image](https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/
 
 ## EXPLOSION
 
+Create an explosion of the specified shape.
 
 ## PLAY_SOUND
 
