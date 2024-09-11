@@ -63,9 +63,10 @@ Using this activation type, will use as activating location the **block the play
 ***
 
 
-# Enchant Action Location
-Some activating actions needs to specify a **location** in order to work (ex: `EXPLOSION` or `SPAWN_ENTITY`).
+# Available Action Locations
+By default, an action uses the **activating location** as location, but you can specify different locations. (For example _apocalypse.yml_)
 
+Available action locations: `ACTIVATING_LOCATION`, `PLAYER`, `PLAYER_EYES`, `RANDOM[range]`.
 ```yaml
 on-activation:
   action-name:
@@ -73,46 +74,10 @@ on-activation:
     location: "yourLocation" <--
 ```
 
-Summary:
-- [BROKEN_BLOCK](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config/#broken_block)
-- [PLAYER](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config/#player)
-- [RANDOM](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config/#random)
-- [WATCHING_DIRECTION](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Enchant-Config/#watching_direction)
-
-
-## BROKEN_BLOCK
-```yaml
-location: "BROKEN_BLOCK"
-```
-Use the broken block location, this location can be specified **only** when using the `activation-type: "BLOCK-BREAK"`.
-
-
-## PLAYER
-```yaml
-location: "PLAYER"
-```
-Use the player location.
-
-
-## RANDOM
-```yaml
-location: "RANDOM[distance]"
-```
-Use a random location inside the specified `distance`, if not specified, it will use 0.
-
-The **center** of the random location is the player position.
-
-The distance must be a number **without decimals**.
-
-
-## WATCHING_DIRECTION
-```yaml
-location: "WATCHING_DIRECTION"
-```
-Get the location on the block the player is **looking at**.
-
-The max distance of the player watching direction is specified in the `config.yml` file in the option `enchant-settings.max-watching-direction-distance`
-
+- `ACTIVATING_LOCATION` -> If not specified, this will be used. (The broken block or the block the player was looking at)
+- `PLAYER` -> Uses the player bottom location.
+- `PLAYER_EYES` -> Uses the player eyes location.
+- `RANDOM[range]` -> Uses a random location in the specified range. (range = A number)
 
 ## Modifying Result Location
 You can modify the location choose using the key-character `+`, the `amount` and the `axis`.
