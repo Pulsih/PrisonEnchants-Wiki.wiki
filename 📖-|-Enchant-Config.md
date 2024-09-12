@@ -130,10 +130,10 @@ on-activation:
   action-name:
     action: "EXPLOSION"
     explosion-type: "yourExplosion" # The type of the explosion
-    range: "yourRange/number"
-    max-range: "yourRange/number"
-    height: "yourHeight/number"
-    max-height: "yourHeight/number"
+    range: "yourRange/number" # The range of the explosion.
+    max-range: "yourRange/number" # The range limit that will never be surpassed.
+    height: "yourHeight/number" # The height of the explosion. (Currently needed only for LAYER)
+    max-height: "yourHeight/number" The height limit that will never be surpassed.
 ```
 
 Create an explosion of the specified shape with the specified range.
