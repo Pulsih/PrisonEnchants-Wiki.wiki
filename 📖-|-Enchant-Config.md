@@ -121,8 +121,30 @@ Example: ![image](https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/
 
 
 ## EXPLOSION
+```yaml
+on-activation:
+  action-name:
+    action: "EXPLOSION"
+    explosion-type: "yourExplosion"
+    range: "yourRange/number"
+    max-range: "yourRange/number"
+    height: "yourHeight/number"
+    max-height: "yourHeight/number"
+```
 
-Create an explosion of the specified shape.
+Create an explosion of the specified shape with the specified range.
+
+The `range` can be specified in **3 different ways**:
+1. `range: "BASED_ON_LEVEL"` -> The range amount will be equals to the current enchant level.
+2. `range: "DYNAMIC"` -> This options required to specify the **max-range**, see under for more explaination.
+3. `range: [number]` -> The range will be the specified number.
+
+`range: "DYNAMIC"` is an intelligent way to automatically calculate the range based on your current level, the max-level and the max-range amount.
+
+Example: 
+- `range: "DYNAMIC"` + `max-range: 20` + `max-level 4`: The effective range will be calculated as: `(max-range / max-level) * currentLevel`.
+- The result will be: When at `level 1 -> range = 5`, `level 2 -> range = 10`, `level 3 -> range = 15`, `level = 4 -> range = 20`.
+
 
 ## PLAY_SOUND
 ```yaml
@@ -158,10 +180,29 @@ on-activation:
 
 Send the specified messages to the player.
 
-The messages support **PlaceholderAPI** and color **codes**.
+The messages support **PlaceholderAPI** and **color codes**.
 
 
 ## SEND_TITLE
+```yaml
+on-activation:
+  action-name:
+    action: "SEND_TITLE" <*>
+    title: "yourTitle" <*>
+```
+
+Send the specified title to the player.
+
+`title` syntax:
+```yaml
+title: "Title<*>,Subtitle,fadeIn,stay,fadeOut"
+```
+
+- `Title` -> The title main text.
+- `Subtitle` -> The subtitle.
+- `fadeIn` -> Time in ticks that takes the title to fade in. [number]
+- `stay` -> Time in ticks for the title to stay. [number]
+- `fadeOut` -> Time in ticks that takes the title to fade out. [number]
 
 
 ## SPAWN_ENTITY
