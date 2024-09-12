@@ -100,6 +100,10 @@ on-activation:
 
 Available enchant actions: `CONSOLE_CMD`, `EXPLOSION`, `PLAY_SOUND`, `SEND_MESSAGE`, `SEND_TITLE`, `SPAWN_ENTITY`, `SPAWN_MINER`.
 
+Every enchant action has **2** common values: `depend-on-action`, `on-end-action`.
+- `depend-on-action: true/false` -> If true, the action won't be processed when activating the enchant, but only if being called from another action.
+- `on-end-action: "actionName"` -> When that action has finished, the specified action will be called.
+
 In the following tutorials, you will be able to see all possible features that each action has.
 
 > [!NOTE]
