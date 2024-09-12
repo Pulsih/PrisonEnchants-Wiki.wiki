@@ -125,7 +125,7 @@ Example: ![image](https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/
 on-activation:
   action-name:
     action: "EXPLOSION"
-    explosion-type: "yourExplosion"
+    explosion-type: "yourExplosion" # The type of the explosion
     range: "yourRange/number"
     max-range: "yourRange/number"
     height: "yourHeight/number"
@@ -133,6 +133,12 @@ on-activation:
 ```
 
 Create an explosion of the specified shape with the specified range.
+
+Available explosion types **(4)**: `CUBE`, `LAYER`, `SPHERE`, `TNT`.
+- `CUBE` -> Create a perfect cuboid using as radius the specified **range**. (range = 3, cube side = 3 + 3 + 1)
+- `LAYER` -> Create a perfect cuboid using as radius the specified **range** and as height the specified **height**. (Needs to specify height)
+- `SPHERE` -> Create a perfect sphere using as radius the specified **range**.
+- `TNT` -> Create an explosion similar to minecraft tnts using as power the specified **range**.
 
 The `range` can be specified in **3 different ways**:
 1. `range: "BASED_ON_LEVEL"` -> The range amount will be equals to the current enchant level.
@@ -144,6 +150,8 @@ The `range` can be specified in **3 different ways**:
 Example: 
 - `range: "DYNAMIC"` + `max-range: 20` + `max-level 4`: The effective range will be calculated as: `(max-range / max-level) * currentLevel`.
 - The result will be: When at `level 1 -> range = 5`, `level 2 -> range = 10`, `level 3 -> range = 15`, `level = 4 -> range = 20`.
+
+The previous mechanism is also valid for `height` and `SPAWN_MINER` action.
 
 
 ## PLAY_SOUND
