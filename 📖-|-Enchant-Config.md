@@ -140,16 +140,16 @@ Available explosion types **(4)**: `CUBE`, `LAYER`, `SPHERE`, `TNT`.
 - `SPHERE` -> Create a perfect sphere using as radius the specified **range**.
 - `TNT` -> Create an explosion similar to minecraft tnts using as power the specified **range**.
 
-The `range` can be specified in **3 different ways**:
-1. `range: "BASED_ON_LEVEL"` -> The range amount will be equals to the current enchant level.
-2. `range: "DYNAMIC"` -> This options required to specify the **max-range**, see under for more explaination.
-3. `range: [number]` -> The range will be the specified number.
+The `range` can be specified in **3** different ways: `BASED_ON_LEVEL`, `DYNAMIC`, `[number]`.
+- `BASED_ON_LEVEL` -> The range amount will be equals to the current enchant level.
+- `DYNAMIC` -> This options required to specify the **max-range**, see under for more explaination.
+- `[number]` -> The range will be the specified number.
 
-`range: "DYNAMIC"` is an intelligent way to automatically calculate the range based on your current level, the max-level and the max-range amount.
+`range: "DYNAMIC"` is an intelligent way to automatically calculate the range based on your **current enchant level**, the **max-level** and the **max-range/** amount.
 
 Example: 
-- `range: "DYNAMIC"` + `max-range: 20` + `max-level 4`: The effective range will be calculated as: `(max-range / max-level) * currentLevel`.
-- The result will be: When at `level 1 -> range = 5`, `level 2 -> range = 10`, `level 3 -> range = 15`, `level = 4 -> range = 20`.
+- `range: "DYNAMIC"` + `max-range: 20` + `max-level 4`: Effective range calculation: `(max-range / max-level) * currentLevel`.
+- Result: When at `level 1 -> range = 5`, `level 2 -> range = 10`, `level 3 -> range = 15`, `level = 4 -> range = 20`.
 
 The previous mechanism is also valid for `height` and `SPAWN_MINER` action.
 
