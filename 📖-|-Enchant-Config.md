@@ -100,6 +100,12 @@ on-activation:
 
 Available enchant actions: `CONSOLE_CMD`, `EXPLOSION`, `PLAY_SOUND`, `SEND_MESSAGE`, `SEND_TITLE`, `SPAWN_ENTITY`, `SPAWN_MINER`.
 
+In the following tutorials, you will be able to see all possible features that each action has.
+
+> [!NOTE]
+> The action key that ends with `<*>` means that the action must specify that path.
+
+
 ## CONSOLE_CMD
 ```yaml
 action: "CONSOLE_CMD" <*>
@@ -119,6 +125,25 @@ Example: ![image](https://github.com/Pulsih/PrisonEnchants-Wiki/assets/74119488/
 Create an explosion of the specified shape.
 
 ## PLAY_SOUND
+```yaml
+on-activation:
+  action-name:
+    action: "PLAY_SOUND" <*>
+    sound: "yourSound" <*>
+    location: "yourLocation" # The location where to play the sound. (ACTIVATING_LOCATION by default)
+```
+
+`sound` sintax:
+```yaml
+sound: "SOUND_ENUM_NAME<*>,volume,pitch,ambient"
+```
+
+Play the specified sound with the selected properties.
+
+- `SOUND_ENUM_NAME` -> The sound to play.
+- `volume` -> The volume of the sound. (How far it will be heard) [number]
+- `pitch` -> The pitch of the sound. [number]
+- `ambient` -> If the sound will be played only for the player (false: by default) or for everyone around (true). [boolean (true/false)]
 
 
 ## SEND_MESSAGE
@@ -128,7 +153,21 @@ Create an explosion of the specified shape.
 
 
 ## SPAWN_ENTITY
+```yaml
+on-activation:
+  action-name:
+    action: "SPAWN_ENTITY" <*>
+    entity-type: "yourEntity" <*>
+    custom-name: "yourName" # The entity custom name. (You can use %player% placeholder)
+    location: "yourLocation" # The location where to spawn the entity. (ACTIVATING_LOCATION by default)
+    direction: "yourDirection" # The direction where the entity will go. (DOWN by default)
+    stay-time: [number] # Delay before removing the entity, in seconds.
+    on-death-action: "anotherAction" # Execute another action when this entity is dead or removed.
+```
 
+If you want to just spawn an entity without any mining, use this action.
+
+To search the **entity enum type**, search on your browser "entity type enum list spigot [yourServerVersion]".
 
 ## SPAWN_MINER
 ```yaml
@@ -149,6 +188,9 @@ on-activation:
 
 Summon the selected entity and make it mine for you, the mining shape is a cuboid, based on the specified range.
 
+To search the **entity enum type**, search on your browser "entity type enum list spigot [yourServerVersion]".
+
+You should avoid using entities such as `LIGHTNING` or `TNT` because they have a short live-time and they won't work well with the movement.
 
 ## SPAWM_PARTICLE
 ```yaml
@@ -161,16 +203,16 @@ on-activation:
 
 Spawn the selected particle at the given location.
 
-If no location has been specified, the activating location will be used.
-
 `particle` sintax:
 ```yaml
 particle: "PARTICLE_ENUM_NAME<*>,count,offSetX,offSetY,offSetZ,extra"
 ```
 
-You need to at least specify the PARTICLE_ENUM_NAME that you can find typing on google "particle enum list spigot [yourServerVersion]".
-- `count` -> How many particles will be spawned.
-- `offSetX` -> Random range on the x axis where the particle can spawn.
-- `offSetY` -> Random range on the y axis where the particle can spawn.
-- `offSetZ` -> Random range on the z axis where the particle can spawn.
-- `extra` -> Extra value that modify the particles (usually the speed).
+To search the **particle enum name** search on your browser "particle enum list spigot [yourServerVersion]".
+
+- `PARTICLE_ENUM_NAME` -> The particle to spawn.
+- `count` -> How many particles will be spawned. [number]
+- `offSetX` -> Random range on the x axis where the particle can spawn. [number]
+- `offSetY` -> Random range on the y axis where the particle can spawn. [number]
+- `offSetZ` -> Random range on the z axis where the particle can spawn. [number]
+- `extra` -> Extra value that modify the particles (usually the speed). [number]
