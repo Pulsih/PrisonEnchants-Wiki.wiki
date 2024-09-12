@@ -131,34 +131,32 @@ Create an explosion of the specified shape.
 
 
 ## SPAWN_MINER
-- Format
 ```yaml
 on-activation:
   action-name:
     action: "SPAWN_MINER" <*>
-    location: "yourLocation" <*>
     entity-type: "yourEntity" <*>
-    custom-name: "&a%player%'s entity" # The entity custom name.
-    range: "yourRange" <*>
-    max-range: "yourMaxRange"
-    direction: "yourDirection" # The direction where the entity will go.
-    speed: 4 # The movement speed.
-    mine-speed: 10 # Delay between explosions, in ticks.
-    stay-time: 4 # Delay before removing the entity, in seconds.
+    range: "yourRange" <*> # The entity mining range.
+    max-range: "yourMaxRange" The entity mining max-range.
+    location: "yourLocation" # The location where to spawn the entity. (ACTIVATING_LOCATION by default)
+    custom-name: "yourName" # The entity custom name. (You can use %player% placeholder)
+    direction: "yourDirection" # The direction where the entity will go. (DOWN by default)
+    speed: [number] # The movement speed.
+    mine-speed: [number] # Delay between explosions, in ticks.
+    stay-time: [number] # Delay before removing the entity, in seconds.
+    on-death-action: "anotherAction" # Execute another action when this entity is dead or removed.
 ```
-- Explanation
 
-Summon the selected entity and make it mine for you.
-
-The entity will mine a cuboid, based on your range, on your fortune and your selected speed (`mine-speed`).
+Summon the selected entity and make it mine for you, the mining shape is a cuboid, based on the specified range.
 
 
 ## SPAWM_PARTICLE
 ```yaml
 on-activation:
   action-name:
-    action: "SPAWN_PARTICLE"
-    particle: "yourParticle"
+    action: "SPAWN_PARTICLE" <*>
+    particle: "yourParticle" <*>
+    location: "yourLocation" # The location where to spawn the particle. (ACTIVATING_LOCATION by default)
 ```
 
 Spawn the selected particle at the given location.
@@ -170,7 +168,7 @@ If no location has been specified, the activating location will be used.
 particle: "PARTICLE_ENUM_NAME<*>,count,offSetX,offSetY,offSetZ,extra"
 ```
 
-You need to at least specify the PARTICLE_ENUM_NAME that you can find typing on google "particle enum list spigot <yourServerVersion>".
+You need to at least specify the PARTICLE_ENUM_NAME that you can find typing on google "particle enum list spigot [yourServerVersion]".
 - `count` -> How many particles will be spawned.
 - `offSetX` -> Random range on the x axis where the particle can spawn.
 - `offSetY` -> Random range on the y axis where the particle can spawn.
