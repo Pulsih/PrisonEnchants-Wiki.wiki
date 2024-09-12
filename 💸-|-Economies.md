@@ -8,7 +8,7 @@ In this page you will understand how to `add` / `remove` economies, `editing` th
 By default, PrisonEnchants starts with **3** different economies: **tokens**, **gems** and **shards**.
 An economy can be used to pay for enchantments or to just have more currencies in the server.
 
-The economy section contains **3 keys**, but only one of the is essential: `enabled:`
+The economy section contains **3 keys**, but only one of them is essential: `enabled:`
 ```yaml
 economy:
   plugin-economies:
