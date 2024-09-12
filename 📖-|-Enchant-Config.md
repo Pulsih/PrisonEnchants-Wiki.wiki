@@ -133,7 +133,7 @@ on-activation:
     location: "yourLocation" # The location where to play the sound. (ACTIVATING_LOCATION by default)
 ```
 
-`sound` sintax:
+`sound` syntax:
 ```yaml
 sound: "SOUND_ENUM_NAME<*>,volume,pitch,ambient"
 ```
@@ -203,7 +203,7 @@ on-activation:
 
 Spawn the selected particle at the given location.
 
-`particle` sintax:
+`particle` syntax:
 ```yaml
 particle: "PARTICLE_ENUM_NAME<*>,count,offSetX,offSetY,offSetZ,extra"
 ```
