@@ -147,6 +147,18 @@ Play the specified sound with the selected properties.
 
 
 ## SEND_MESSAGE
+```yaml
+on-activation:
+  action-name:
+    action: "SEND_MESSAGE" <*>
+    message: <*>
+      - "Message1"
+      - "Message2"
+```
+
+Send the specified messages to the player.
+
+The messages support **PlaceholderAPI** and color **codes**.
 
 
 ## SEND_TITLE
