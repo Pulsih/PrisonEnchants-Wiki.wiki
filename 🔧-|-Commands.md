@@ -1,5 +1,16 @@
 To see the command permissions click [here](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%E2%9A%99%EF%B8%8F-%7C-Permissions).
 
+# Commands List
+Command | Description
+------------- | -------------
+**/prisonenchants discord** | _Shows the link to join the support discord._
+**prisonenchants.economyList** | _Access to the `/prisonenchants economyList` command._
+**prisonenchants.enchant** | _Access to the `/prisonenchants enchant` command._
+**prisonenchants.enchantList** | _Access to the `/prisonenchants enchantList` command._
+**prisonenchants.forceEnchant** | _Access to the `/prisonenchants forceEnchant` command. (Usefull for custom guis to force players to enchant the item in the hand)_
+**prisonenchants.help** | _Access to the `/prisonenchants help` command. (Display all the info about commands)_
+**prisonenchants.placeholders** | _Access to the `/prisonenchants placeholders` command._
+**prisonenchants.reload** | _Access to the `/prisonenchants reload` command._
 
 # Commands mechanism
 PrisonEnchants's commands use an unique way to manage the final result of the execute commands.
