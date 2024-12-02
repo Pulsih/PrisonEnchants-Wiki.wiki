@@ -4,13 +4,13 @@ To see the command permissions click [here](https://github.com/Pulsih/PrisonEnch
 Command | Description
 ------------- | -------------
 **/prisonenchants discord** | _Shows the link to join the support discord._
-**prisonenchants.economyList** | _Access to the `/prisonenchants economyList` command._
-**prisonenchants.enchant** | _Access to the `/prisonenchants enchant` command._
-**prisonenchants.enchantList** | _Access to the `/prisonenchants enchantList` command._
-**prisonenchants.forceEnchant** | _Access to the `/prisonenchants forceEnchant` command. (Usefull for custom guis to force players to enchant the item in the hand)_
-**prisonenchants.help** | _Access to the `/prisonenchants help` command. (Display all the info about commands)_
-**prisonenchants.placeholders** | _Access to the `/prisonenchants placeholders` command._
-**prisonenchants.reload** | _Access to the `/prisonenchants reload` command._
+**/prisonenchants economyList** | _Shows a list of all registered economies._
+**/prisonenchants enchant <add/remove/set> <enchantment> <amount>** | _Add, remove or set the specified enchantment using the selected amount._
+**/prisonenchants enchantList** | _Shows a list of all registered enchantments._
+**/prisonenchants forceEnchant <playerName> <add/remove/set> <enchantment> <amount>** | _Force the selected player to enchant its item in the hand with the specified enchant, this is very useful for guis. (This command does not override cost or limit, unless you specify it with the cmd modifiers)_
+**/prisonenchants help** | _Display all the info about commands._
+**/prisonenchants placeholders** | _Shows a list of all available placeholders of PrisonEnchants._
+**/prisonenchants reload** | _Reload the plugin. (Type 2 times to confirm)_
 
 # Commands mechanism
 PrisonEnchants's commands use an unique way to manage the final result of the execute commands.
