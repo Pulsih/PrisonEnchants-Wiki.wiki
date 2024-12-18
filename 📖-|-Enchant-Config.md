@@ -12,6 +12,11 @@ item-blacklist: # List of items where you won't be able to add this enchant.
   - "DIAMOND_SWORD"
   - "GOLD_SWORD"
 item-blacklist-is-whitelist: false # Turns the item blacklist in a whitelist.
+world-blacklist: # The list of world names where this enchant won't activate.
+- "yourCustomWorld1"
+- "yourCustomWorld2"
+commands-on-enchant: # List of commands executed once the item has been enchanted.
+- "yourCmd %levels% %newLevel%"
 ```
 These are the properties that every single enchant will have.
 
