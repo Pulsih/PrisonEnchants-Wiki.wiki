@@ -9,13 +9,15 @@
 # Enchant placeholders
 Identifier | Description
 ------------- | -------------
-**%prisonenchants_base_cost:enchantName%** | _Get the base cost of the selected enchant._
-**%prisonenchants_cost:enchantName%** / **%prisonenchants_cost:enchantName:number%** | _Get the actual cost of the selected enchant at the current level (You can also specify how the cost would be with more levels adding another `:` and your number at the end, for example `:3`._
-**%prisonenchants_current_level:enchantName%** | _Get the current level of the selected enchant in your hand._
-**%prisonenchants_description:enchantName%** | _Get the description of the selected enchant._
-**%prisonenchants_displayname:enchantName%** | _Get the displayname of the selected enchant._
-**%prisonenchants_enchant_economy:enchantName%** | _Get the economy name is use of the selected enchant._
-**%prisonenchants_current_maxlevel:enchantName%** | _Get the max level of the selected enchant._
+%prisonenchants_base_cost:enchantName%** | **Get the base cost of the selected enchant.**
+%prisonenchants_chance:enchantName%** | **Get the activation chance of the selected custom enchant.**
+%prisonenchants_cooldown:enchantName%** | **Get the cooldown of the selected custom enchant.**
+%prisonenchants_cost:enchantName:sum% | **Get the cost of the selected enchant at his current level + the `sum` selected, based on the specified price increase formula (You can also not specify ":sum" to return the cost at the current level)**
+%prisonenchants_current_level:enchantName% | **Get the current level of the selected enchant in your hand.**
+%prisonenchants_description:enchantName% | **Get the description of the selected enchant.**
+%prisonenchants_displayname:enchantName% | **Get the displayname of the selected enchant.**
+%prisonenchants_enchant_economy:enchantName% | **Get the economy name used from the selected enchant.**
+%prisonenchants_maxlevel:enchantName% | **Get the max level of the selected enchant.**
 
 > [!NOTE]
 > `enchantName` is your desired enchant, `number` is your desired number.
@@ -24,7 +26,7 @@ Identifier | Description
 # Economy placeholders
 Identifier | Description
 ------------- | -------------
-**%prisonenchants_economyName%** | _Returns how much `economyName` the player has (Already formatted with `.`)._
+%prisonenchants_economyName% | **Returns how much `economyName` the player has (By default formatted with commas).**
 
 You can also format the placeholder adding at the end of it:
 - **_long** | _Return the amount of economyName raw._
