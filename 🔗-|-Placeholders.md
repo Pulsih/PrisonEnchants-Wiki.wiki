@@ -9,9 +9,9 @@
 # Enchant placeholders
 Identifier | Description
 ------------- | -------------
-%prisonenchants_base_cost:enchantName%** | **Get the base cost of the selected enchant.**
-%prisonenchants_chance:enchantName%** | **Get the activation chance of the selected custom enchant.**
-%prisonenchants_cooldown:enchantName%** | **Get the cooldown of the selected custom enchant.**
+%prisonenchants_base_cost:enchantName% | **Get the base cost of the selected enchant.**
+%prisonenchants_chance:enchantName% | **Get the activation chance of the selected custom enchant.**
+%prisonenchants_cooldown:enchantName% | **Get the cooldown of the selected custom enchant.**
 %prisonenchants_cost:enchantName:sum% | **Get the cost of the selected enchant at his current level + the `sum` selected, based on the specified price increase formula (You can also not specify ":sum" to return the cost at the current level)**
 %prisonenchants_current_level:enchantName% | **Get the current level of the selected enchant in your hand.**
 %prisonenchants_description:enchantName% | **Get the description of the selected enchant.**
