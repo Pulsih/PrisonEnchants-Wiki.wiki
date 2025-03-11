@@ -15,7 +15,7 @@
 Identifier | Description
 ------------- | -------------
 %prisonenchants_base_cost[`enchantName`]% | **Get the base cost of the selected enchant.**
-%prisonenchants_chance[`enchantName`]% | **Get the activation chance of the selected custom enchant.**
+%prisonenchants_chance[`enchantName`][`level`]% | **Get the activation chance percentage at the level 1, or at the specified level in the second pair of parenthesis.**
 %prisonenchants_cooldown[`enchantName`]% | **Get the base cooldown of the selected custom enchant.**
 %prisonenchants_cost[`enchantName`][`levels`]% | **Calculate the cost of the next level + additional levels specified in the second pair of parenthesis.**
 %prisonenchants_current_level[`enchantName`]% | **Get the current level of the selected enchant in your hand.**
