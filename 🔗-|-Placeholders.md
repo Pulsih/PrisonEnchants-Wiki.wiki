@@ -7,17 +7,23 @@
 > You can see the registered placeholders in-game with the command **/pe placeholders**.
 
 # Enchant placeholders
+
+> Placeholder format: `%prisonenchants_placeolderIdentifier[FirstEnchantArgument][SecondPossibleNumberArgument]%`
+>
+> The **first** argument is needed to retrieve the information from it, the **second** one is optional and you can only use it in some placeholders.
+
 Identifier | Description
 ------------- | -------------
-%prisonenchants_base_cost:`enchantName`% | **Get the base cost of the selected enchant.**
-%prisonenchants_chance:`enchantName`% | **Get the activation chance of the selected custom enchant.**
-%prisonenchants_cooldown:`enchantName`% | **Get the cooldown of the selected custom enchant.**
-%prisonenchants_cost:`enchantName`:sum% | **Get the cost of the selected enchant at his current level + the `sum` selected, based on the specified price increase formula (You can also not specify ":sum" to return the cost at the current level)**
-%prisonenchants_current_level:`enchantName`% | **Get the current level of the selected enchant in your hand.**
-%prisonenchants_description:`enchantName`% | **Get the description of the selected enchant.**
-%prisonenchants_displayname:`enchantName`% | **Get the displayname of the selected enchant.**
-%prisonenchants_enchant_economy:`enchantName`% | **Get the economy name used from the selected enchant.**
-%prisonenchants_maxlevel:`enchantName`% | **Get the max level of the selected enchant.**
+%prisonenchants_base_cost[`enchantName`]% | **Get the base cost of the selected enchant.**
+%prisonenchants_chance[`enchantName`]% | **Get the activation chance of the selected custom enchant.**
+%prisonenchants_cooldown[`enchantName`]% | **Get the base cooldown of the selected custom enchant.**
+%prisonenchants_cost[`enchantName`][`levels`]% | **Calculate the cost of the next level + additional levels specified in the second pair of parenthesis.**
+%prisonenchants_current_level[`enchantName`]% | **Get the current level of the selected enchant in your hand.**
+%prisonenchants_description[`enchantName`]% | **Get the description of the selected enchant.**
+%prisonenchants_displayname[`enchantName`]% | **Get the displayname of the selected enchant.**
+%prisonenchants_enchant_economy[`enchantName`]% | **Get the economy name used from the selected enchant.**
+%prisonenchants_maxlevel[`enchantName`]% | **Get the max level of the selected enchant.**
+%prisonenchants_refund_amount[`enchantName`][`levels`]% | **Get the refund amount of the current level + additional levels specified in the second pair of parenthesis.**
 
 > [!NOTE]
 > `enchantName` is your desired enchant, `number` is your desired number.
