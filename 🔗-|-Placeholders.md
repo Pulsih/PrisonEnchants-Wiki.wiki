@@ -28,8 +28,8 @@ Identifier | Description
 ------------- | -------------
 %prisonenchants_`economyName`% | **Returns how much `economyName` the player has (By default formatted with commas).**
 %prisonenchants_`economyName`_total_multipliers% | **Returns the current total % of `economyName` multipliers for the player.**
-%prisonenchants_`economyName`_temporary_multiplier% | **Returns the current total % of `economyName` temporary multipliers for the player.**
-%prisonenchants_`economyName`_permanent_multiplier% | **Returns the current total % of `economyName` permanent multipliers for the player.**
+%prisonenchants_`economyName`_temporary_multipliers% | **Returns the current total % of `economyName` temporary multipliers for the player.**
+%prisonenchants_`economyName`_permanent_multipliers% | **Returns the current total % of `economyName` permanent multipliers for the player.**
 
 You can also format the placeholder adding at the end of it:
 - **_long** | _Return the amount of economyName raw._
