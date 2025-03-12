@@ -2,22 +2,48 @@ This page contains all the properties of **every single prisonenchant's enchant*
 
 Not all enchants will have all of these because they are optional.
 
+> [!NOTE]
+> Properties marked with `<*>` are necessary.
+
 ```yaml
-displayname: "&aEnchantName" <*> # The name visualized in the item lore.
-description: "Enchant Description." # The description shown in the description placeholder.
-max-level: 2 # The max level of the enchant.
-cost: 10 # The base cost the enchant.
-cost-multiplier: "50%" # The cost increasing %
-enchant-economy: "availableEconomy" # The registered economy that will be used for the cost.
-conflicts-with: # Enchant names that will conflict with this one (you won't be able to enchant if you have already one of these enchants in the item)
+# The name visualized in the item lore.
+displayname: "&aEnchantName" <*>
+
+# The description shown in the description placeholder.
+description: "Enchant Description." 
+
+# The max level of the enchant.
+max-level: 2 
+
+# The base cost the enchant.
+cost: 10
+
+# The cost increase formula that will override the default one if specified here.
+cost-increase-formula: "base_cost + base_cost * current_level"
+
+# The registered economy that will be used for the cost.
+# If not specified it will use the one set in the config.
+enchant-economy: "availableEconomy" 
+
+# Enchant names that will conflict with this one.
+# (It means that you won't be able to enchant if you have already one of these enchants in the item)
+conflicts-with: 
   - "enchantName"
-item-blacklist: # List of items where you won't be able to add this enchant.
+
+# List of items where you won't be able to add this enchant.
+item-blacklist: 
   - "DIAMOND_SWORD"
   - "GOLD_SWORD"
-item-blacklist-is-whitelist: false # Turns the item blacklist in a whitelist.
-world-blacklist: # The list of world names where this enchant won't activate.
+
+# Turns the item blacklist in a whitelist.
+item-blacklist-is-whitelist: false
+
+# The list of world names where this enchant won't activate.
+world-blacklist:
 - "yourCustomWorld1"
 - "yourCustomWorld2"
-commands-on-enchant: # List of commands executed once the item has been enchanted.
+
+# List of commands executed once the item has been enchanted.
+commands-on-enchant:
 - "yourCmd %levels% %newLevel%"
 ```
