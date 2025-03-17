@@ -48,4 +48,4 @@ commands-on-enchant:
 - "yourCmd %levels% %newLevel%"
 ```
 
-# Continue to: [Custom enchant properties]()
+**Continue to: [Custom enchant properties]()**
