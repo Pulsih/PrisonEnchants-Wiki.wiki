@@ -1,1 +1,1 @@
-# Continue to --> [Custom enchant properties]()
+[Custom enchant properties]()
