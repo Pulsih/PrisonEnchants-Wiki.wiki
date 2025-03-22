@@ -48,4 +48,4 @@ commands-on-enchant:
 - "yourCmd %levels% %newLevel%"
 ```
 
-> **Continue to: [Custom enchant properties]()**
+> **Continue to: [Custom enchant properties](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Custom-enchant-properties)**
