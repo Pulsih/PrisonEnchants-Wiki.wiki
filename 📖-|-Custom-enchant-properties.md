@@ -1,4 +1,5 @@
-### **Custom enchants inhert all the properties of normal enchants**
+> [!IMPORTANT] 
+> **Custom enchants inherit all the properties of normal enchants!**
 
 > [!NOTE]
 > Properties marked with `<*>` are necessary.
