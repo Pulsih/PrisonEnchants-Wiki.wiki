@@ -14,3 +14,5 @@ on-activation:
   action-name:
   ...
 ```
+
+# Activation type
