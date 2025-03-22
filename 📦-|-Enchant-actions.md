@@ -1,6 +1,6 @@
 ```yml
 on-activation:
-  action-name: # <--- This is an action
+  action-name: # <--- This is an action, the name can be whatever you want.
     action: "actionIdentifier"
     ... # Action values
 ```
