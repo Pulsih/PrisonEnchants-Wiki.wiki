@@ -11,4 +11,5 @@
 ### 📜 **Enchant configuration guides**
 - [📖 | Default properties](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Defatul-enchant-properties)
 - [📖 | Custom properties](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Custom-enchant-properties)
+- [📦 | Enchant actions](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%A6-%7C-Enchant-actions)
   - [🟠 | CONSOLE_CMD](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%9F%A0-%7C-CONSOLE_CMD-Action)
