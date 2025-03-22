@@ -12,7 +12,7 @@ on-activation:
 
 [Where to find the different sound namespacekeys?](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%91-%7C-Find-Sound,-Particle-&-Entitiy-NamespaceKeys)
 
-Values explaination:
+Values explanation:
 - `sound.namespacekey` | The sound to play. (This is the only value needed)
 - `volume` -> The volume (a number) of the sound. (How far it will be heard)
 - `pitch` -> The pitch (a number) of the sound. (Speed up or slow down the sound)
