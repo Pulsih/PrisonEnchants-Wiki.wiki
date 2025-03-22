@@ -1,3 +1,6 @@
+> [!NOTE]
+> Properties marked with `<*>` are necessary.
+
 ```yaml
 # The chance to activate the enchant, you can also use decimals.
 chance: "50%" <*>
