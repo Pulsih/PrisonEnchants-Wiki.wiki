@@ -36,3 +36,5 @@ There are various interaction types:
 - `RAYCAST[RIGHT]` -> Activate the enchant when right-clicking.
 - `RAYCAST[SHIFT_RIGHT]` -> Activate the enchant when ONLY shifting + right-clicking.
 - `RAYCAST[UP_RIGHT]` -> Activate the enchant when ONLY NOT shifting + right-clicking.
+
+> **Continue to: [Enchant actions](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%A6-%7C-Enchant-actions)**
