@@ -9,7 +9,7 @@ on-activation:
 PrisonEnchants has many different actions allowing you to fully customize your enchants.
 
 Current action names:
-- [`CONSOLE_CMD`](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%9F%A0-%7C-CONSOLE_CMD-Action) | Execute a command through console.
+- [`CONSOLE_CMD`](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%9F%A0-%7C-CONSOLE_CMD) | Execute a command through console.
 - `EXPLOSION` | Create an explosion that break blocks.
 - `PLAY_SOUND` | Play a sound.
 - `SEND_MESSAGE` | Send a message to the player.
