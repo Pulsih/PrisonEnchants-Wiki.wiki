@@ -5,7 +5,7 @@ Generate an explosion with all possible customizations.
 
 ```yml
 on-activation:
-  explode:
+  action-name:
     action: "EXPLOSION" <*>
     explosion-type: "explosionType" <*>
     range: "yourRange" <*>
