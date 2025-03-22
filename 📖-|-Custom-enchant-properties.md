@@ -6,6 +6,7 @@
 
 ```yaml
 # The chance to activate the enchant, you can also use decimals.
+# If not specified the enchant won't activate.
 chance: "50%" <*>
 
  # The enchant cooldown in ticks (20 ticks = 1 second).
