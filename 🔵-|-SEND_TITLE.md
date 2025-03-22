@@ -10,7 +10,7 @@ on-activation:
     title: "title<*>,subtitle,fadeIn,stay,fadeOut" <*>
 ```
 
-Values explaination:
+Values explanation:
 - `title` | The title main text. (supports colors)
 - `subtitle` | The subtitle. (supports colors)
 - `fadeIn` | Time, in ticks, that takes the title to fade in.
