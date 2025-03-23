@@ -14,7 +14,7 @@ economy:
   plugin-economies:
     tokens:
       enabled: true <*>
-      color: "&6"
+      color: "<gold>"
       first-join-amount: 100
 ```
 
@@ -23,7 +23,7 @@ economy:
 
 ### **Keys**
   - `enabled: true` | If not enabled, this economy won't be loaded to the server.
-  - `color: "&6"` | The color that will replace the placeholder %economy_color% in the messages.
+  - `color: "<gold>"` | The color that will replace the placeholder %economy_color% in the messages.
   - `first-join-amount: 100` | The amount of tokens given to the player the first time that he join in the server.
 
 You must at least specify if the economy is enabled with `enabled: true/false`, the other keys can be ignored.
@@ -46,7 +46,7 @@ economy:
   custom-economies:
     yourCustomEconomy:
       enabled: false
-      color: "&2"
+      color: "color"
       balance-placeholder: "%yourCustomEconomy_balance%"
       add-cmd: "yourCustomEconomy add %player% %amount%"
       remove-cmd: "yourCustomEconomy remove %player% %amount%"
