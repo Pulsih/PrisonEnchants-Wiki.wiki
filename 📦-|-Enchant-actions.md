@@ -17,3 +17,5 @@ Current action names:
 - `SPAWN_ENTITY` | Spawn an entity that can move.
 - `SPAWN_MINER` | Spawn an entity that can move and mine.
 - `SPAWM_PARTICLE` | Spawn a particle.
+
+You can see all the defalt enchants created by me with all the actions set up [here](https://github.com/Pulsih/PrisonEnchants-Wiki)
