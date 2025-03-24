@@ -13,7 +13,7 @@
 - [📖 | Custom properties](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Custom-enchant-properties)
 - [📦 | Enchant actions](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%A6-%7C-Enchant-actions)
   - [🟠 | CONSOLE_CMD](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%9F%A0-%7C-CONSOLE_CMD)
-  - [🔴 | EXPLOSION](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%94%B4-%7C-EXPLOSION)
+  - [💥 | EXPLOSION](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%92%A5-%7C-EXPLOSION)
   - [🟡 | PLAY_SOUND](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%9F%A1-%7C-PLAY_SOUND)
   - [🟢 | SEND_MESSAGE](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%9F%A2-%7C-SEND_MESSAGE)
   - [🔵 | SEND_TITLE](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%94%B5-%7C-SEND_TITLE)
