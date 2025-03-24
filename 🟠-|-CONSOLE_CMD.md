@@ -14,6 +14,9 @@ on-activation:
 
 In the commands list, you can specify as many commands as you want to be executed from the console.
 
+> [!IMPORTANT]
+> The command string must not start with the `/` (The console already add it by it-self)
+
 The commands contains various **placeholders**, such as:
 - `%player%` | Returns the **name** of the player that activated the enchant.
 - `%enchant_level%` | Returns the **current level** of the enchant that has the player.
