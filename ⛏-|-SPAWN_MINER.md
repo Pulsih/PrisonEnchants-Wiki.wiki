@@ -36,7 +36,7 @@ The only additional value is `mine-delay`: It defines the delay, in ticks (20 ti
 > [!NOTE]
 > If the mine-delay is not specified, it will use 5 as default.
 
-### Examples found in apocalypse.yml
+### Example found in apocalypse.yml
 Spawn a zombie in a random location within 5 blocks that mines cubes every 5 ticks while going down.
 ```yml
 on-activation:
