@@ -17,4 +17,6 @@
   - [🔊 | PLAY_SOUND](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%9F%A1-%7C-PLAY_SOUND)
   - [💬 | SEND_MESSAGE](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%9F%A2-%7C-SEND_MESSAGE)
   - [🔵 | SEND_TITLE](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%94%B5-%7C-SEND_TITLE)
+  - [🐼 | SPAWN_ENTITY](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%94%B5-%7C-SPAWN_ENTITY)
+  - [⛏ | SPAWN_MINER](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%94%B5-%7C-SPAWN_MINER)
   - [✨ | SPAWN_PARTICLE](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%9F%A3-%7C-SPAWN_PARTICLE)
