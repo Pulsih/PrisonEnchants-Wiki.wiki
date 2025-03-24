@@ -49,6 +49,8 @@ If a **custom movement** has been specified, it will execute the whole list of m
 If `movement-loop` is enabled, the movement type or custom movement will be **executed from the beginning**, till the entity gets removed.
 
 ### Example of on-death-action found in nuke
+When the TNT has been spawned, play the spawn sound, and when the TNT has been removed, execute the explosion action.
+
 ```yml
 on-activation:
   spawn-nuke: # Spawn 4 nukes.
@@ -76,4 +78,15 @@ on-activation:
     action: "PLAY_SOUND"
     sound: "ENTITY_CHICKEN_EGG,5,1,true"
     on-end-action: "spawn-particle"
+
+  explode: # Explode when the nuke has been removed.
+    # When an action depend on another one, and it does not
+    # specify its location, it will use the location of the action
+    # origin (this will explode at the entity death location).
+    depend-on-action: true
+    action: "EXPLOSION"
+    explosion-type: "SPHERE"
+    range: "DYNAMIC"
+    max-range: 12
+    on-end-action: "play-explosion-sound"
 ```
