@@ -1,5 +1,8 @@
 Spawn the specified entity.
 
+> [!NOTE]
+> Properties marked with `<*>` are necessary.
+
 ```yml
 on-activation:
   action-name:
