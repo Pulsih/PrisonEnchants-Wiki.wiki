@@ -6,8 +6,8 @@ Not all enchants will have all of these because they are optional.
 > Properties marked with `<*>` are necessary.
 
 ```yaml
-# The name visualized in the item lore.
-displayname: "&aEnchantName" <*>
+# The name visualized in the item lore, you can use colors.
+displayname: "EnchantName" <*>
 
 # The description shown in the description placeholder.
 description: "Enchant Description." 
