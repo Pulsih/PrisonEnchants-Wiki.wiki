@@ -43,9 +43,19 @@ world-blacklist:
 - "yourCustomWorld1"
 - "yourCustomWorld2"
 
-# List of commands executed once the item has been enchanted.
-commands-on-enchant:
-- "yourCmd %levels% %newLevel%"
+# List of commands executed every time the item has been enchanted.
+# Available plsceholders:
+# %player% -> Returns the player name.
+# %levels% -> The total amount of levels added.
+# %newLevel% -> The new level of the enchant.
+#
+# Command types:
+# [CONSOLE] -> The command will be executed from the console. (Don't need a / at the beginning)
+# [PLAYER] -> The command will be executed from the player. (Need a / at the beginning or it will be typed as a message)
+commands-on-enchant: # Here you can see some examples.
+- "[CONSOLE] command"
+- "[PLAYER] this is a message from the player"
+- "[PLAYER] /command"
 ```
 
 > **Continue to: [Custom enchant properties](https://github.com/Pulsih/PrisonEnchants-Wiki/wiki/%F0%9F%93%96-%7C-Custom-enchant-properties)**
