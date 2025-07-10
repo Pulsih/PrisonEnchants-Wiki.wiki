@@ -44,7 +44,7 @@ world-blacklist:
 - "yourCustomWorld2"
 
 # List of commands executed every time the item has been enchanted.
-# Available plsceholders:
+# Available placeholders:
 # %player% -> Returns the player name.
 # %levels% -> The total amount of levels added.
 # %newLevel% -> The new level of the enchant.
