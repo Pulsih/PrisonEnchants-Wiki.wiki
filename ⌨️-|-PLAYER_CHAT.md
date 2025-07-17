@@ -1,4 +1,4 @@
-Force the player to chat (At difference from SEND_MESSAGE, this action will make the player type a message in chat, or execute a command).
+Force the player to chat.
 
 > [!NOTE]
 > Properties marked with `<*>` are necessary.
